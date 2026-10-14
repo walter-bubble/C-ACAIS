@@ -1,0 +1,241 @@
+county,latitude,longitude,soil_ph,crop,ph_score,ph_status,assessment_scope
+Murang'a,-0.792847020330815,36.80431202480871,5.3,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.80431202480871,5.3,Common bean,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.80431202480871,5.3,Sorghum,80.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.80431202480871,5.3,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.80431202480871,5.3,Cowpea,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.80431202480871,5.3,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,36.80431202480871,5.3,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,36.80431202480871,5.3,Common bean,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,36.80431202480871,5.3,Sorghum,80.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,36.80431202480871,5.3,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,36.80431202480871,5.3,Cowpea,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,36.80431202480871,5.3,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.80431202480871,5.1,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.80431202480871,5.1,Common bean,86.67,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.80431202480871,5.1,Sorghum,60.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.80431202480871,5.1,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.80431202480871,5.1,Cowpea,86.67,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.80431202480871,5.1,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,36.906933375831805,5.4,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,36.906933375831805,5.4,Common bean,96.67,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,36.906933375831805,5.4,Sorghum,90.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,36.906933375831805,5.4,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,36.906933375831805,5.4,Cowpea,96.67,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,36.906933375831805,5.4,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.906933375831805,5.3,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.906933375831805,5.3,Common bean,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.906933375831805,5.3,Sorghum,80.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.906933375831805,5.3,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.906933375831805,5.3,Cowpea,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,36.906933375831805,5.3,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.906933375831805,5.2,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.906933375831805,5.2,Common bean,90.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.906933375831805,5.2,Sorghum,70.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.906933375831805,5.2,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.906933375831805,5.2,Cowpea,90.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.641902242480163,36.906933375831805,5.2,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.00955472685491,5.7,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.00955472685491,5.7,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.00955472685491,5.7,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.00955472685491,5.7,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.00955472685491,5.7,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.00955472685491,5.7,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.00955472685491,5.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.00955472685491,5.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.00955472685491,5.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.00955472685491,5.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.00955472685491,5.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.00955472685491,5.5,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.00955472685491,5.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.00955472685491,5.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.00955472685491,5.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.00955472685491,5.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.00955472685491,5.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.00955472685491,5.5,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.00955472685491,5.3,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.00955472685491,5.3,Common bean,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.00955472685491,5.3,Sorghum,80.0,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.00955472685491,5.3,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.00955472685491,5.3,Cowpea,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.00955472685491,5.3,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.11217607787801,6.2,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.11217607787801,6.2,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.11217607787801,6.2,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.11217607787801,6.2,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.11217607787801,6.2,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.11217607787801,6.2,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.11217607787801,5.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.11217607787801,5.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.11217607787801,5.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.11217607787801,5.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.11217607787801,5.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.11217607787801,5.5,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.11217607787801,5.9,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.11217607787801,5.9,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.11217607787801,5.9,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.11217607787801,5.9,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.11217607787801,5.9,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.11217607787801,5.9,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.11217607787801,5.7,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.11217607787801,5.7,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.11217607787801,5.7,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.11217607787801,5.7,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.11217607787801,5.7,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.11217607787801,5.7,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.11217607787801,5.8,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.11217607787801,5.8,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.11217607787801,5.8,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.11217607787801,5.8,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.11217607787801,5.8,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.11217607787801,5.8,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.21479742890112,6.0,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.21479742890112,6.0,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.21479742890112,6.0,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.21479742890112,6.0,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.21479742890112,6.0,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-1.0192641871067931,37.21479742890112,6.0,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.21479742890112,5.7,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.21479742890112,5.7,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.21479742890112,5.7,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.21479742890112,5.7,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.21479742890112,5.7,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.943791798181467,37.21479742890112,5.7,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.21479742890112,6.0,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.21479742890112,6.0,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.21479742890112,6.0,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.21479742890112,6.0,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.21479742890112,6.0,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.868319409256141,37.21479742890112,6.0,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.21479742890112,6.1,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.21479742890112,6.1,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.21479742890112,6.1,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.21479742890112,6.1,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.21479742890112,6.1,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.792847020330815,37.21479742890112,6.1,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.21479742890112,6.2,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.21479742890112,6.2,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.21479742890112,6.2,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.21479742890112,6.2,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.21479742890112,6.2,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Murang'a,-0.717374631405489,37.21479742890112,6.2,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.017727988127646,6.8,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.017727988127646,6.8,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.017727988127646,6.8,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.017727988127646,6.8,Pearl millet,91.67,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.017727988127646,6.8,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.017727988127646,6.8,Irish potato,86.96,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.017727988127646,6.4,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.017727988127646,6.4,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.017727988127646,6.4,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.017727988127646,6.4,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.017727988127646,6.4,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.017727988127646,6.4,Irish potato,95.65,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.15947559906257,6.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.15947559906257,6.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.15947559906257,6.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.15947559906257,6.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.15947559906257,6.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.15947559906257,6.5,Irish potato,93.48,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.15947559906257,5.9,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.15947559906257,5.9,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.15947559906257,5.9,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.15947559906257,5.9,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.15947559906257,5.9,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.15947559906257,5.9,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.15947559906257,6.9,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.15947559906257,6.9,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.15947559906257,6.9,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.15947559906257,6.9,Pearl millet,88.89,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.15947559906257,6.9,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.15947559906257,6.9,Irish potato,84.78,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.301223209997495,5.8,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.301223209997495,5.8,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.301223209997495,5.8,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.301223209997495,5.8,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.301223209997495,5.8,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.6363525127010887,37.301223209997495,5.8,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.301223209997495,5.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.301223209997495,5.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.301223209997495,5.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.301223209997495,5.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.301223209997495,5.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.301223209997495,5.5,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.301223209997495,5.8,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.301223209997495,5.8,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.301223209997495,5.8,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.301223209997495,5.8,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.301223209997495,5.8,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.301223209997495,5.8,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.301223209997495,5.7,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.301223209997495,5.7,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.301223209997495,5.7,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.301223209997495,5.7,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.301223209997495,5.7,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.301223209997495,5.7,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.44297082093242,6.3,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.44297082093242,6.3,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.44297082093242,6.3,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.44297082093242,6.3,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.44297082093242,6.3,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.44297082093242,6.3,Irish potato,97.83,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.44297082093242,6.0,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.44297082093242,6.0,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.44297082093242,6.0,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.44297082093242,6.0,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.44297082093242,6.0,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.2048715520518598,37.44297082093242,6.0,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.44297082093242,5.7,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.44297082093242,5.7,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.44297082093242,5.7,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.44297082093242,5.7,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.44297082093242,5.7,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.44297082093242,5.7,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.44297082093242,6.7,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.44297082093242,6.7,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.44297082093242,6.7,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.44297082093242,6.7,Pearl millet,94.44,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.44297082093242,6.7,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.44297082093242,6.7,Irish potato,89.13,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.58471843186735,6.0,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.58471843186735,6.0,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.58471843186735,6.0,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.58471843186735,6.0,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.58471843186735,6.0,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.58471843186735,6.0,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.58471843186735,6.4,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.58471843186735,6.4,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.58471843186735,6.4,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.58471843186735,6.4,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.58471843186735,6.4,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.58471843186735,6.4,Irish potato,95.65,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.58471843186735,7.0,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.58471843186735,7.0,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.58471843186735,7.0,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.58471843186735,7.0,Pearl millet,86.11,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.58471843186735,7.0,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.58471843186735,7.0,Irish potato,82.61,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.58471843186735,7.2,Maize,93.33,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.58471843186735,7.2,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.58471843186735,7.2,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.58471843186735,7.2,Pearl millet,80.56,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.58471843186735,7.2,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-0.9172175782857072,37.58471843186735,7.2,Irish potato,78.26,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.72646604280227,6.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.72646604280227,6.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.72646604280227,6.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.72646604280227,6.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.72646604280227,6.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.4925255258180123,37.72646604280227,6.5,Irish potato,93.48,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.72646604280227,6.5,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.72646604280227,6.5,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.72646604280227,6.5,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.72646604280227,6.5,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.72646604280227,6.5,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.3486985389349362,37.72646604280227,6.5,Irish potato,93.48,Tolerated but suboptimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.72646604280227,6.1,Maize,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.72646604280227,6.1,Common bean,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.72646604280227,6.1,Sorghum,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.72646604280227,6.1,Pearl millet,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.72646604280227,6.1,Cowpea,100.0,Optimal,Soil pH only; not overall crop suitability
+Machakos,-1.0610445651687836,37.72646604280227,6.1,Irish potato,100.0,Optimal,Soil pH only; not overall crop suitability

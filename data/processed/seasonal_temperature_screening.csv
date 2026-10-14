@@ -1,0 +1,217 @@
+county,year,season,crop,seasonal_temperature_c,temperature_score,temperature_status,assessment_scope
+Machakos,2012,long_rains,Maize,22.01333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,long_rains,Common bean,22.01333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,long_rains,Sorghum,22.01333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,long_rains,Pearl millet,22.01333333333333,88.51,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,long_rains,Cowpea,22.01333333333333,85.07,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,long_rains,Irish potato,22.01333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,short_rains,Maize,21.18,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,short_rains,Common bean,21.18,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,short_rains,Sorghum,21.18,97.07,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,short_rains,Pearl millet,21.18,85.31,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,short_rains,Cowpea,21.18,80.9,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2012,short_rains,Irish potato,21.18,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,long_rains,Maize,21.47666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,long_rains,Common bean,21.47666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,long_rains,Sorghum,21.47666666666667,98.13,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,long_rains,Pearl millet,21.47666666666667,86.45,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,long_rains,Cowpea,21.47666666666667,82.38,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,long_rains,Irish potato,21.47666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,short_rains,Maize,21.13,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,short_rains,Common bean,21.13,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,short_rains,Sorghum,21.13,96.89,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,short_rains,Pearl millet,21.13,85.12,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,short_rains,Cowpea,21.13,80.65,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2013,short_rains,Irish potato,21.13,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,long_rains,Maize,21.38,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,long_rains,Common bean,21.38,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,long_rains,Sorghum,21.38,97.79,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,long_rains,Pearl millet,21.38,86.08,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,long_rains,Cowpea,21.38,81.9,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,long_rains,Irish potato,21.38,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,short_rains,Maize,21.366666666666664,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,short_rains,Common bean,21.366666666666664,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,short_rains,Sorghum,21.366666666666664,97.74,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,short_rains,Pearl millet,21.366666666666664,86.03,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,short_rains,Cowpea,21.366666666666664,81.83,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2014,short_rains,Irish potato,21.366666666666664,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,long_rains,Maize,21.896666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,long_rains,Common bean,21.896666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,long_rains,Sorghum,21.896666666666665,99.63,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,long_rains,Pearl millet,21.896666666666665,88.06,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,long_rains,Cowpea,21.896666666666665,84.48,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,long_rains,Irish potato,21.896666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,short_rains,Maize,21.706666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,short_rains,Common bean,21.706666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,short_rains,Sorghum,21.706666666666667,98.95,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,short_rains,Pearl millet,21.706666666666667,87.33,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,short_rains,Cowpea,21.706666666666667,83.53,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2015,short_rains,Irish potato,21.706666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,long_rains,Maize,22.146666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,long_rains,Common bean,22.146666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,long_rains,Sorghum,22.146666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,long_rains,Pearl millet,22.146666666666665,89.03,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,long_rains,Cowpea,22.146666666666665,85.73,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,long_rains,Irish potato,22.146666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,short_rains,Maize,21.33,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,short_rains,Common bean,21.33,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,short_rains,Sorghum,21.33,97.61,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,short_rains,Pearl millet,21.33,85.88,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,short_rains,Cowpea,21.33,81.65,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2016,short_rains,Irish potato,21.33,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,long_rains,Maize,22.27333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,long_rains,Common bean,22.27333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,long_rains,Sorghum,22.27333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,long_rains,Pearl millet,22.27333333333333,89.51,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,long_rains,Cowpea,22.27333333333333,86.37,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,long_rains,Irish potato,22.27333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,short_rains,Maize,21.506666666666664,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,short_rains,Common bean,21.506666666666664,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,short_rains,Sorghum,21.506666666666664,98.24,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,short_rains,Pearl millet,21.506666666666664,86.56,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,short_rains,Cowpea,21.506666666666664,82.53,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2017,short_rains,Irish potato,21.506666666666664,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,long_rains,Maize,20.93,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,long_rains,Common bean,20.93,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,long_rains,Sorghum,20.93,96.18,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,long_rains,Pearl millet,20.93,84.35,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,long_rains,Cowpea,20.93,79.65,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,long_rains,Irish potato,20.93,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,short_rains,Maize,21.31,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,short_rains,Common bean,21.31,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,short_rains,Sorghum,21.31,97.54,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,short_rains,Pearl millet,21.31,85.81,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,short_rains,Cowpea,21.31,81.55,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2018,short_rains,Irish potato,21.31,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,long_rains,Maize,22.95,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,long_rains,Common bean,22.95,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,long_rains,Sorghum,22.95,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,long_rains,Pearl millet,22.95,92.12,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,long_rains,Cowpea,22.95,89.75,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,long_rains,Irish potato,22.95,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,short_rains,Maize,21.05,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,short_rains,Common bean,21.05,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,short_rains,Sorghum,21.05,96.61,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,short_rains,Pearl millet,21.05,84.81,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,short_rains,Cowpea,21.05,80.25,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2019,short_rains,Irish potato,21.05,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,long_rains,Maize,21.743333333333336,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,long_rains,Common bean,21.743333333333336,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,long_rains,Sorghum,21.743333333333336,99.08,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,long_rains,Pearl millet,21.743333333333336,87.47,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,long_rains,Cowpea,21.743333333333336,83.72,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,long_rains,Irish potato,21.743333333333336,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,short_rains,Maize,21.793333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,short_rains,Common bean,21.793333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,short_rains,Sorghum,21.793333333333333,99.26,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,short_rains,Pearl millet,21.793333333333333,87.67,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,short_rains,Cowpea,21.793333333333333,83.97,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Machakos,2020,short_rains,Irish potato,21.793333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,long_rains,Maize,18.86,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,long_rains,Common bean,18.86,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,long_rains,Sorghum,18.86,88.79,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,long_rains,Pearl millet,18.86,76.38,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,long_rains,Cowpea,18.86,69.3,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,long_rains,Irish potato,18.86,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,short_rains,Maize,17.98,99.88,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,short_rains,Common bean,17.98,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,short_rains,Sorghum,17.98,85.64,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,short_rains,Pearl millet,17.98,73.0,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,short_rains,Cowpea,17.98,64.9,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2012,short_rains,Irish potato,17.98,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,long_rains,Maize,18.563333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,long_rains,Common bean,18.563333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,long_rains,Sorghum,18.563333333333333,87.73,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,long_rains,Pearl millet,18.563333333333333,75.24,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,long_rains,Cowpea,18.563333333333333,67.82,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,long_rains,Irish potato,18.563333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,short_rains,Maize,17.973333333333333,99.83,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,short_rains,Common bean,17.973333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,short_rains,Sorghum,17.973333333333333,85.62,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,short_rains,Pearl millet,17.973333333333333,72.97,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,short_rains,Cowpea,17.973333333333333,64.87,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2013,short_rains,Irish potato,17.973333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,long_rains,Maize,18.476666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,long_rains,Common bean,18.476666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,long_rains,Sorghum,18.476666666666667,87.42,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,long_rains,Pearl millet,18.476666666666667,74.91,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,long_rains,Cowpea,18.476666666666667,67.38,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,long_rains,Irish potato,18.476666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,short_rains,Maize,18.17333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,short_rains,Common bean,18.17333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,short_rains,Sorghum,18.17333333333333,86.33,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,short_rains,Pearl millet,18.17333333333333,73.74,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,short_rains,Cowpea,18.17333333333333,65.87,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2014,short_rains,Irish potato,18.17333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,long_rains,Maize,18.87,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,long_rains,Common bean,18.87,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,long_rains,Sorghum,18.87,88.82,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,long_rains,Pearl millet,18.87,76.42,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,long_rains,Cowpea,18.87,69.35,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,long_rains,Irish potato,18.87,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,short_rains,Maize,18.63,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,short_rains,Common bean,18.63,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,short_rains,Sorghum,18.63,87.96,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,short_rains,Pearl millet,18.63,75.5,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,short_rains,Cowpea,18.63,68.15,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2015,short_rains,Irish potato,18.63,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,long_rains,Maize,19.286666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,long_rains,Common bean,19.286666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,long_rains,Sorghum,19.286666666666665,90.31,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,long_rains,Pearl millet,19.286666666666665,78.03,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,long_rains,Cowpea,19.286666666666665,71.43,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,long_rains,Irish potato,19.286666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,short_rains,Maize,18.17333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,short_rains,Common bean,18.17333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,short_rains,Sorghum,18.17333333333333,86.33,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,short_rains,Pearl millet,18.17333333333333,73.74,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,short_rains,Cowpea,18.17333333333333,65.87,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2016,short_rains,Irish potato,18.17333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,long_rains,Maize,19.336666666666662,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,long_rains,Common bean,19.336666666666662,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,long_rains,Sorghum,19.336666666666662,90.49,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,long_rains,Pearl millet,19.336666666666662,78.22,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,long_rains,Cowpea,19.336666666666662,71.68,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,long_rains,Irish potato,19.336666666666662,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,short_rains,Maize,18.430000000000003,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,short_rains,Common bean,18.430000000000003,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,short_rains,Sorghum,18.430000000000003,87.25,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,short_rains,Pearl millet,18.430000000000003,74.73,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,short_rains,Cowpea,18.430000000000003,67.15,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2017,short_rains,Irish potato,18.430000000000003,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,long_rains,Maize,18.30333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,long_rains,Common bean,18.30333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,long_rains,Sorghum,18.30333333333333,86.8,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,long_rains,Pearl millet,18.30333333333333,74.24,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,long_rains,Cowpea,18.30333333333333,66.52,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,long_rains,Irish potato,18.30333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,short_rains,Maize,18.30666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,short_rains,Common bean,18.30666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,short_rains,Sorghum,18.30666666666667,86.81,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,short_rains,Pearl millet,18.30666666666667,74.26,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,short_rains,Cowpea,18.30666666666667,66.53,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2018,short_rains,Irish potato,18.30666666666667,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,long_rains,Maize,20.036666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,long_rains,Common bean,20.036666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,long_rains,Sorghum,20.036666666666665,92.99,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,long_rains,Pearl millet,20.036666666666665,80.91,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,long_rains,Cowpea,20.036666666666665,75.18,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,long_rains,Irish potato,20.036666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,short_rains,Maize,18.37,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,short_rains,Common bean,18.37,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,short_rains,Sorghum,18.37,87.04,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,short_rains,Pearl millet,18.37,74.5,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,short_rains,Cowpea,18.37,66.85,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2019,short_rains,Irish potato,18.37,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,long_rains,Maize,19.126666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,long_rains,Common bean,19.126666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,long_rains,Sorghum,19.126666666666665,89.74,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,long_rains,Pearl millet,19.126666666666665,77.41,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,long_rains,Cowpea,19.126666666666665,70.63,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,long_rains,Irish potato,19.126666666666665,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,short_rains,Maize,18.41333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,short_rains,Common bean,18.41333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,short_rains,Sorghum,18.41333333333333,87.19,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,short_rains,Pearl millet,18.41333333333333,74.67,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,short_rains,Cowpea,18.41333333333333,67.07,Tolerated but suboptimal,Temperature-only screening; not a validated planting recommendation
+Murang'a,2020,short_rains,Irish potato,18.41333333333333,100.0,Optimal,Temperature-only screening; not a validated planting recommendation

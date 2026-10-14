@@ -1,0 +1,109 @@
+county,year,crop,annual_mean_temp_c,annual_rainfall_mm,temperature_score,temperature_status,rainfall_score,rainfall_status,climate_screening_score,assessment_scope
+Machakos,2012,Maize,21.16333333333333,762.25,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2012,Common bean,21.16333333333333,762.25,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2012,Sorghum,21.16333333333333,762.25,97.01,Tolerated but suboptimal,0.0,Outside absolute range,48.51,Annual temperature and rainfall screening only
+Machakos,2012,Pearl millet,21.16333333333333,762.25,85.24,Tolerated but suboptimal,100.0,Optimal,92.62,Annual temperature and rainfall screening only
+Machakos,2012,Cowpea,21.16333333333333,762.25,80.82,Tolerated but suboptimal,100.0,Optimal,90.41,Annual temperature and rainfall screening only
+Machakos,2012,Irish potato,21.16333333333333,762.25,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2013,Maize,20.798333333333336,953.54,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2013,Common bean,20.798333333333336,953.54,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2013,Sorghum,20.798333333333336,953.54,95.71,Tolerated but suboptimal,0.0,Outside absolute range,47.85,Annual temperature and rainfall screening only
+Machakos,2013,Pearl millet,20.798333333333336,953.54,83.84,Tolerated but suboptimal,96.65,Tolerated but suboptimal,90.25,Annual temperature and rainfall screening only
+Machakos,2013,Cowpea,20.798333333333336,953.54,78.99,Tolerated but suboptimal,100.0,Optimal,89.5,Annual temperature and rainfall screening only
+Machakos,2013,Irish potato,20.798333333333336,953.54,100.0,Optimal,93.6,Tolerated but suboptimal,96.8,Annual temperature and rainfall screening only
+Machakos,2014,Maize,21.005,688.99,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2014,Common bean,21.005,688.99,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2014,Sorghum,21.005,688.99,96.45,Tolerated but suboptimal,55.5,Tolerated but suboptimal,75.97,Annual temperature and rainfall screening only
+Machakos,2014,Pearl millet,21.005,688.99,84.63,Tolerated but suboptimal,100.0,Optimal,92.31,Annual temperature and rainfall screening only
+Machakos,2014,Cowpea,21.005,688.99,80.02,Tolerated but suboptimal,100.0,Optimal,90.01,Annual temperature and rainfall screening only
+Machakos,2014,Irish potato,21.005,688.99,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2015,Maize,21.4175,872.39,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2015,Common bean,21.4175,872.39,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2015,Sorghum,21.4175,872.39,97.92,Tolerated but suboptimal,0.0,Outside absolute range,48.96,Annual temperature and rainfall screening only
+Machakos,2015,Pearl millet,21.4175,872.39,86.22,Tolerated but suboptimal,100.0,Optimal,93.11,Annual temperature and rainfall screening only
+Machakos,2015,Cowpea,21.4175,872.39,82.09,Tolerated but suboptimal,100.0,Optimal,91.05,Annual temperature and rainfall screening only
+Machakos,2015,Irish potato,21.4175,872.39,100.0,Optimal,96.98,Tolerated but suboptimal,98.49,Annual temperature and rainfall screening only
+Machakos,2016,Maize,21.04083333333333,722.63,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2016,Common bean,21.04083333333333,722.63,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2016,Sorghum,21.04083333333333,722.63,96.57,Tolerated but suboptimal,0.0,Outside absolute range,48.28,Annual temperature and rainfall screening only
+Machakos,2016,Pearl millet,21.04083333333333,722.63,84.77,Tolerated but suboptimal,100.0,Optimal,92.38,Annual temperature and rainfall screening only
+Machakos,2016,Cowpea,21.04083333333333,722.63,80.2,Tolerated but suboptimal,100.0,Optimal,90.1,Annual temperature and rainfall screening only
+Machakos,2016,Irish potato,21.04083333333333,722.63,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2017,Maize,21.43166666666667,564.6800000000001,100.0,Optimal,91.17,Tolerated but suboptimal,95.59,Annual temperature and rainfall screening only
+Machakos,2017,Common bean,21.43166666666667,564.6800000000001,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2017,Sorghum,21.43166666666667,564.6800000000001,97.97,Tolerated but suboptimal,100.0,Optimal,98.98,Annual temperature and rainfall screening only
+Machakos,2017,Pearl millet,21.43166666666667,564.6800000000001,86.28,Tolerated but suboptimal,100.0,Optimal,93.14,Annual temperature and rainfall screening only
+Machakos,2017,Cowpea,21.43166666666667,564.6800000000001,82.16,Tolerated but suboptimal,100.0,Optimal,91.08,Annual temperature and rainfall screening only
+Machakos,2017,Irish potato,21.43166666666667,564.6800000000001,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2018,Maize,20.899166666666662,1047.33,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2018,Common bean,20.899166666666662,1047.33,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2018,Sorghum,20.899166666666662,1047.33,96.07,Tolerated but suboptimal,0.0,Outside absolute range,48.03,Annual temperature and rainfall screening only
+Machakos,2018,Pearl millet,20.899166666666662,1047.33,84.23,Tolerated but suboptimal,90.79,Tolerated but suboptimal,87.51,Annual temperature and rainfall screening only
+Machakos,2018,Cowpea,20.899166666666662,1047.33,79.5,Tolerated but suboptimal,100.0,Optimal,89.75,Annual temperature and rainfall screening only
+Machakos,2018,Irish potato,20.899166666666662,1047.33,100.0,Optimal,89.69,Tolerated but suboptimal,94.84,Annual temperature and rainfall screening only
+Machakos,2019,Maize,21.631666666666664,1061.93,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2019,Common bean,21.631666666666664,1061.93,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2019,Sorghum,21.631666666666664,1061.93,98.68,Tolerated but suboptimal,0.0,Outside absolute range,49.34,Annual temperature and rainfall screening only
+Machakos,2019,Pearl millet,21.631666666666664,1061.93,87.04,Tolerated but suboptimal,89.88,Tolerated but suboptimal,88.46,Annual temperature and rainfall screening only
+Machakos,2019,Cowpea,21.631666666666664,1061.93,83.16,Tolerated but suboptimal,100.0,Optimal,91.58,Annual temperature and rainfall screening only
+Machakos,2019,Irish potato,21.631666666666664,1061.93,100.0,Optimal,89.09,Tolerated but suboptimal,94.55,Annual temperature and rainfall screening only
+Machakos,2020,Maize,21.254166666666663,968.23,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2020,Common bean,21.254166666666663,968.23,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Machakos,2020,Sorghum,21.254166666666663,968.23,97.34,Tolerated but suboptimal,0.0,Outside absolute range,48.67,Annual temperature and rainfall screening only
+Machakos,2020,Pearl millet,21.254166666666663,968.23,85.59,Tolerated but suboptimal,95.74,Tolerated but suboptimal,90.66,Annual temperature and rainfall screening only
+Machakos,2020,Cowpea,21.254166666666663,968.23,81.27,Tolerated but suboptimal,100.0,Optimal,90.63,Annual temperature and rainfall screening only
+Machakos,2020,Irish potato,21.254166666666663,968.23,100.0,Optimal,92.99,Tolerated but suboptimal,96.5,Annual temperature and rainfall screening only
+Murang'a,2012,Maize,17.948333333333334,1227.36,99.68,Tolerated but suboptimal,97.72,Tolerated but suboptimal,98.7,Annual temperature and rainfall screening only
+Murang'a,2012,Common bean,17.948333333333334,1227.36,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2012,Sorghum,17.948333333333334,1227.36,85.53,Tolerated but suboptimal,0.0,Outside absolute range,42.77,Annual temperature and rainfall screening only
+Murang'a,2012,Pearl millet,17.948333333333334,1227.36,72.88,Tolerated but suboptimal,79.54,Tolerated but suboptimal,76.21,Annual temperature and rainfall screening only
+Murang'a,2012,Cowpea,17.948333333333334,1227.36,64.74,Tolerated but suboptimal,100.0,Optimal,82.37,Annual temperature and rainfall screening only
+Murang'a,2012,Irish potato,17.948333333333334,1227.36,100.0,Optimal,82.19,Tolerated but suboptimal,91.09,Annual temperature and rainfall screening only
+Murang'a,2013,Maize,17.746666666666666,1290.36,98.42,Tolerated but suboptimal,92.47,Tolerated but suboptimal,95.44,Annual temperature and rainfall screening only
+Murang'a,2013,Common bean,17.746666666666666,1290.36,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2013,Sorghum,17.746666666666666,1290.36,84.81,Tolerated but suboptimal,0.0,Outside absolute range,42.41,Annual temperature and rainfall screening only
+Murang'a,2013,Pearl millet,17.746666666666666,1290.36,72.1,Tolerated but suboptimal,75.6,Tolerated but suboptimal,73.85,Annual temperature and rainfall screening only
+Murang'a,2013,Cowpea,17.746666666666666,1290.36,63.73,Tolerated but suboptimal,100.0,Optimal,81.86,Annual temperature and rainfall screening only
+Murang'a,2013,Irish potato,17.746666666666666,1290.36,100.0,Optimal,79.57,Tolerated but suboptimal,89.78,Annual temperature and rainfall screening only
+Murang'a,2014,Maize,17.97,1051.41,99.81,Tolerated but suboptimal,100.0,Optimal,99.91,Annual temperature and rainfall screening only
+Murang'a,2014,Common bean,17.97,1051.41,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2014,Sorghum,17.97,1051.41,85.61,Tolerated but suboptimal,0.0,Outside absolute range,42.8,Annual temperature and rainfall screening only
+Murang'a,2014,Pearl millet,17.97,1051.41,72.96,Tolerated but suboptimal,90.54,Tolerated but suboptimal,81.75,Annual temperature and rainfall screening only
+Murang'a,2014,Cowpea,17.97,1051.41,64.85,Tolerated but suboptimal,100.0,Optimal,82.42,Annual temperature and rainfall screening only
+Murang'a,2014,Irish potato,17.97,1051.41,100.0,Optimal,89.52,Tolerated but suboptimal,94.76,Annual temperature and rainfall screening only
+Murang'a,2015,Maize,18.36,1295.09,100.0,Optimal,92.08,Tolerated but suboptimal,96.04,Annual temperature and rainfall screening only
+Murang'a,2015,Common bean,18.36,1295.09,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2015,Sorghum,18.36,1295.09,87.0,Tolerated but suboptimal,0.0,Outside absolute range,43.5,Annual temperature and rainfall screening only
+Murang'a,2015,Pearl millet,18.36,1295.09,74.46,Tolerated but suboptimal,75.31,Tolerated but suboptimal,74.88,Annual temperature and rainfall screening only
+Murang'a,2015,Cowpea,18.36,1295.09,66.8,Tolerated but suboptimal,100.0,Optimal,83.4,Annual temperature and rainfall screening only
+Murang'a,2015,Irish potato,18.36,1295.09,100.0,Optimal,79.37,Tolerated but suboptimal,89.69,Annual temperature and rainfall screening only
+Murang'a,2016,Maize,18.095,993.79,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2016,Common bean,18.095,993.79,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2016,Sorghum,18.095,993.79,86.05,Tolerated but suboptimal,0.0,Outside absolute range,43.02,Annual temperature and rainfall screening only
+Murang'a,2016,Pearl millet,18.095,993.79,73.44,Tolerated but suboptimal,94.14,Tolerated but suboptimal,83.79,Annual temperature and rainfall screening only
+Murang'a,2016,Cowpea,18.095,993.79,65.47,Tolerated but suboptimal,100.0,Optimal,82.73,Annual temperature and rainfall screening only
+Murang'a,2016,Irish potato,18.095,993.79,100.0,Optimal,91.93,Tolerated but suboptimal,95.97,Annual temperature and rainfall screening only
+Murang'a,2017,Maize,18.44083333333333,887.73,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2017,Common bean,18.44083333333333,887.73,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2017,Sorghum,18.44083333333333,887.73,87.29,Tolerated but suboptimal,0.0,Outside absolute range,43.65,Annual temperature and rainfall screening only
+Murang'a,2017,Pearl millet,18.44083333333333,887.73,74.77,Tolerated but suboptimal,100.0,Optimal,87.38,Annual temperature and rainfall screening only
+Murang'a,2017,Cowpea,18.44083333333333,887.73,67.2,Tolerated but suboptimal,100.0,Optimal,83.6,Annual temperature and rainfall screening only
+Murang'a,2017,Irish potato,18.44083333333333,887.73,100.0,Optimal,96.34,Tolerated but suboptimal,98.17,Annual temperature and rainfall screening only
+Murang'a,2018,Maize,17.962500000000002,1523.5,99.77,Tolerated but suboptimal,73.04,Tolerated but suboptimal,86.41,Annual temperature and rainfall screening only
+Murang'a,2018,Common bean,17.962500000000002,1523.5,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2018,Sorghum,17.962500000000002,1523.5,85.58,Tolerated but suboptimal,0.0,Outside absolute range,42.79,Annual temperature and rainfall screening only
+Murang'a,2018,Pearl millet,17.962500000000002,1523.5,72.93,Tolerated but suboptimal,61.03,Tolerated but suboptimal,66.98,Annual temperature and rainfall screening only
+Murang'a,2018,Cowpea,17.962500000000002,1523.5,64.81,Tolerated but suboptimal,99.55,Tolerated but suboptimal,82.18,Annual temperature and rainfall screening only
+Murang'a,2018,Irish potato,17.962500000000002,1523.5,100.0,Optimal,69.85,Tolerated but suboptimal,84.92,Annual temperature and rainfall screening only
+Murang'a,2019,Maize,18.683333333333334,1617.83,100.0,Optimal,65.18,Tolerated but suboptimal,82.59,Annual temperature and rainfall screening only
+Murang'a,2019,Common bean,18.683333333333334,1617.83,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2019,Sorghum,18.683333333333334,1617.83,88.15,Tolerated but suboptimal,0.0,Outside absolute range,44.08,Annual temperature and rainfall screening only
+Murang'a,2019,Pearl millet,18.683333333333334,1617.83,75.71,Tolerated but suboptimal,55.14,Tolerated but suboptimal,65.42,Annual temperature and rainfall screening only
+Murang'a,2019,Cowpea,18.683333333333334,1617.83,68.42,Tolerated but suboptimal,97.73,Tolerated but suboptimal,83.08,Annual temperature and rainfall screening only
+Murang'a,2019,Irish potato,18.683333333333334,1617.83,100.0,Optimal,65.92,Tolerated but suboptimal,82.96,Annual temperature and rainfall screening only
+Murang'a,2020,Maize,18.3225,1332.75,100.0,Optimal,88.94,Tolerated but suboptimal,94.47,Annual temperature and rainfall screening only
+Murang'a,2020,Common bean,18.3225,1332.75,100.0,Optimal,100.0,Optimal,100.0,Annual temperature and rainfall screening only
+Murang'a,2020,Sorghum,18.3225,1332.75,86.87,Tolerated but suboptimal,0.0,Outside absolute range,43.44,Annual temperature and rainfall screening only
+Murang'a,2020,Pearl millet,18.3225,1332.75,74.32,Tolerated but suboptimal,72.95,Tolerated but suboptimal,73.63,Annual temperature and rainfall screening only
+Murang'a,2020,Cowpea,18.3225,1332.75,66.61,Tolerated but suboptimal,100.0,Optimal,83.31,Annual temperature and rainfall screening only
+Murang'a,2020,Irish potato,18.3225,1332.75,100.0,Optimal,77.8,Tolerated but suboptimal,88.9,Annual temperature and rainfall screening only

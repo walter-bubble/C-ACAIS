@@ -1,0 +1,1081 @@
+county,year,season,crop,scenario,scenario_score,scenario_rank
+Machakos,2012,long_rains,Maize,baseline,100.0,1.0
+Machakos,2012,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2012,long_rains,Sorghum,baseline,70.0,6.0
+Machakos,2012,long_rains,Pearl millet,baseline,95.09702564102562,4.0
+Machakos,2012,long_rains,Cowpea,baseline,93.74613333333332,5.0
+Machakos,2012,long_rains,Irish potato,baseline,99.15673913043477,3.0
+Machakos,2012,short_rains,Maize,baseline,100.0,1.0
+Machakos,2012,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2012,short_rains,Sorghum,baseline,68.452,6.0
+Machakos,2012,short_rains,Pearl millet,baseline,93.84061538461539,4.0
+Machakos,2012,short_rains,Cowpea,baseline,92.1128,5.0
+Machakos,2012,short_rains,Irish potato,baseline,99.15673913043477,3.0
+Murang'a,2012,long_rains,Maize,baseline,99.02968,2.0
+Murang'a,2012,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2012,long_rains,Sorghum,baseline,65.20400000000001,6.0
+Murang'a,2012,long_rains,Pearl millet,baseline,84.02752923076923,5.0
+Murang'a,2012,long_rains,Cowpea,baseline,87.5656,4.0
+Murang'a,2012,long_rains,Irish potato,baseline,94.46484000000001,3.0
+Murang'a,2012,short_rains,Maize,baseline,98.58068,2.0
+Murang'a,2012,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2012,short_rains,Sorghum,baseline,63.972,6.0
+Murang'a,2012,short_rains,Pearl millet,baseline,82.70076,5.0
+Murang'a,2012,short_rains,Cowpea,baseline,85.8408,4.0
+Murang'a,2012,short_rains,Irish potato,baseline,94.46484000000001,3.0
+Machakos,2013,long_rains,Maize,baseline,100.0,1.0
+Machakos,2013,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2013,long_rains,Sorghum,baseline,68.86733333333335,6.0
+Machakos,2013,long_rains,Pearl millet,baseline,93.00409993589744,4.0
+Machakos,2013,long_rains,Cowpea,baseline,92.69426666666668,5.0
+Machakos,2013,long_rains,Irish potato,baseline,96.97587413043479,3.0
+Machakos,2013,short_rains,Maize,baseline,100.0,1.0
+Machakos,2013,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2013,short_rains,Sorghum,baseline,68.382,6.0
+Machakos,2013,short_rains,Pearl millet,baseline,92.48143326923076,4.0
+Machakos,2013,short_rains,Cowpea,baseline,92.01480000000001,5.0
+Machakos,2013,short_rains,Irish potato,baseline,96.97587413043479,3.0
+Murang'a,2013,long_rains,Maize,baseline,97.48617999999999,2.0
+Murang'a,2013,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2013,long_rains,Sorghum,baseline,64.78866666666667,6.0
+Murang'a,2013,long_rains,Pearl millet,baseline,82.42262217948718,5.0
+Murang'a,2013,long_rains,Cowpea,baseline,86.98413333333333,4.0
+Murang'a,2013,long_rains,Irish potato,baseline,93.69309,3.0
+Murang'a,2013,short_rains,Maize,baseline,97.02084666666667,2.0
+Murang'a,2013,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2013,short_rains,Sorghum,baseline,63.96266666666667,6.0
+Murang'a,2013,short_rains,Pearl millet,baseline,81.53308371794873,5.0
+Murang'a,2013,short_rains,Cowpea,baseline,85.82773333333333,4.0
+Murang'a,2013,short_rains,Irish potato,baseline,93.69309,3.0
+Machakos,2014,long_rains,Maize,baseline,100.0,1.0
+Machakos,2014,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2014,long_rains,Sorghum,baseline,85.35047,6.0
+Machakos,2014,long_rains,Pearl millet,baseline,94.14215384615385,4.0
+Machakos,2014,long_rains,Cowpea,baseline,92.5048,5.0
+Machakos,2014,long_rains,Irish potato,baseline,99.15673913043477,3.0
+Machakos,2014,short_rains,Maize,baseline,100.0,1.0
+Machakos,2014,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2014,short_rains,Sorghum,baseline,85.33180333333333,6.0
+Machakos,2014,short_rains,Pearl millet,baseline,94.12205128205127,4.0
+Machakos,2014,short_rains,Cowpea,baseline,92.47866666666667,5.0
+Machakos,2014,short_rains,Irish potato,baseline,99.15673913043477,3.0
+Murang'a,2014,long_rains,Maize,baseline,100.0,1.0
+Murang'a,2014,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2014,long_rains,Sorghum,baseline,64.66733333333335,6.0
+Murang'a,2014,long_rains,Pearl millet,baseline,86.68266176282052,5.0
+Murang'a,2014,long_rains,Cowpea,baseline,86.81426666666667,4.0
+Murang'a,2014,long_rains,Irish potato,baseline,96.6202275,3.0
+Murang'a,2014,short_rains,Maize,baseline,100.0,1.0
+Murang'a,2014,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2014,short_rains,Sorghum,baseline,64.24266666666666,6.0
+Murang'a,2014,short_rains,Pearl millet,baseline,86.22532842948718,4.0
+Murang'a,2014,short_rains,Cowpea,baseline,86.21973333333332,5.0
+Murang'a,2014,short_rains,Irish potato,baseline,96.6202275,3.0
+Machakos,2015,long_rains,Maize,baseline,100.0,1.0
+Machakos,2015,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2015,long_rains,Sorghum,baseline,69.45533333333333,6.0
+Machakos,2015,long_rains,Pearl millet,baseline,94.92112820512821,4.0
+Machakos,2015,long_rains,Cowpea,baseline,93.51746666666666,5.0
+Machakos,2015,long_rains,Irish potato,baseline,97.96996163043477,3.0
+Machakos,2015,short_rains,Maize,baseline,100.0,1.0
+Machakos,2015,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2015,short_rains,Sorghum,baseline,69.18933333333334,6.0
+Machakos,2015,short_rains,Pearl millet,baseline,94.63466666666667,4.0
+Machakos,2015,short_rains,Cowpea,baseline,93.14506666666668,5.0
+Machakos,2015,short_rains,Irish potato,baseline,97.96996163043477,3.0
+Murang'a,2015,long_rains,Maize,baseline,97.370295,2.0
+Murang'a,2015,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2015,long_rains,Sorghum,baseline,65.218,6.0
+Murang'a,2015,long_rains,Pearl millet,baseline,82.79806740384615,5.0
+Murang'a,2015,long_rains,Cowpea,baseline,87.5852,4.0
+Murang'a,2015,long_rains,Irish potato,baseline,93.6351475,3.0
+Murang'a,2015,short_rains,Maize,baseline,97.370295,2.0
+Murang'a,2015,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2015,short_rains,Sorghum,baseline,64.882,6.0
+Murang'a,2015,short_rains,Pearl millet,baseline,82.43622124999999,5.0
+Murang'a,2015,short_rains,Cowpea,baseline,87.1148,4.0
+Murang'a,2015,short_rains,Irish potato,baseline,93.6351475,3.0
+Machakos,2016,long_rains,Maize,baseline,100.0,1.0
+Machakos,2016,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2016,long_rains,Sorghum,baseline,70.0,6.0
+Machakos,2016,long_rains,Pearl millet,baseline,95.29805128205129,4.0
+Machakos,2016,long_rains,Cowpea,baseline,94.00746666666666,5.0
+Machakos,2016,long_rains,Irish potato,baseline,99.15673913043477,3.0
+Machakos,2016,short_rains,Maize,baseline,100.0,1.0
+Machakos,2016,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2016,short_rains,Sorghum,baseline,68.662,6.0
+Machakos,2016,short_rains,Pearl millet,baseline,94.06676923076924,4.0
+Machakos,2016,short_rains,Cowpea,baseline,92.4068,5.0
+Machakos,2016,short_rains,Irish potato,baseline,99.15673913043477,3.0
+Murang'a,2016,long_rains,Maize,baseline,100.0,1.0
+Murang'a,2016,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2016,long_rains,Sorghum,baseline,65.80133333333333,6.0
+Murang'a,2016,long_rains,Pearl millet,baseline,88.96266003205128,4.0
+Murang'a,2016,long_rains,Cowpea,baseline,88.40186666666666,5.0
+Murang'a,2016,long_rains,Irish potato,baseline,97.32607250000001,3.0
+Murang'a,2016,short_rains,Maize,baseline,100.0,1.0
+Murang'a,2016,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2016,short_rains,Sorghum,baseline,64.24266666666666,6.0
+Murang'a,2016,short_rains,Pearl millet,baseline,87.28409592948718,4.0
+Murang'a,2016,short_rains,Cowpea,baseline,86.21973333333332,5.0
+Murang'a,2016,short_rains,Irish potato,baseline,97.32607250000001,3.0
+Machakos,2017,long_rains,Maize,baseline,97.10398,4.0
+Machakos,2017,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2017,long_rains,Sorghum,baseline,100.0,1.0
+Machakos,2017,long_rains,Pearl millet,baseline,95.48902564102565,5.0
+Machakos,2017,long_rains,Cowpea,baseline,94.25573333333332,6.0
+Machakos,2017,long_rains,Irish potato,baseline,99.15673913043477,3.0
+Machakos,2017,short_rains,Maize,baseline,97.10398,4.0
+Machakos,2017,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2017,short_rains,Sorghum,baseline,98.90933333333334,3.0
+Machakos,2017,short_rains,Pearl millet,baseline,94.3331282051282,5.0
+Machakos,2017,short_rains,Cowpea,baseline,92.75306666666665,6.0
+Machakos,2017,short_rains,Irish potato,baseline,99.15673913043477,2.0
+Murang'a,2017,long_rains,Maize,baseline,100.0,1.0
+Murang'a,2017,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2017,long_rains,Sorghum,baseline,65.87133333333333,6.0
+Murang'a,2017,long_rains,Pearl millet,baseline,91.06143589743589,4.0
+Murang'a,2017,long_rains,Cowpea,baseline,88.49986666666666,5.0
+Murang'a,2017,long_rains,Irish potato,baseline,98.6253075,3.0
+Murang'a,2017,short_rains,Maize,baseline,100.0,1.0
+Murang'a,2017,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2017,short_rains,Sorghum,baseline,64.602,6.0
+Murang'a,2017,short_rains,Pearl millet,baseline,89.69446153846154,4.0
+Murang'a,2017,short_rains,Cowpea,baseline,86.7228,5.0
+Murang'a,2017,short_rains,Irish potato,baseline,98.6253075,3.0
+Machakos,2018,long_rains,Maize,baseline,100.0,1.0
+Machakos,2018,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2018,long_rains,Sorghum,baseline,68.102,6.0
+Machakos,2018,long_rains,Pearl millet,baseline,90.4565035576923,5.0
+Machakos,2018,long_rains,Cowpea,baseline,91.6228,4.0
+Machakos,2018,long_rains,Irish potato,baseline,95.82694663043478,3.0
+Machakos,2018,short_rains,Maize,baseline,100.0,1.0
+Machakos,2018,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2018,short_rains,Sorghum,baseline,68.634,6.0
+Machakos,2018,short_rains,Pearl millet,baseline,91.02942663461538,5.0
+Machakos,2018,short_rains,Cowpea,baseline,92.36760000000001,4.0
+Machakos,2018,short_rains,Irish potato,baseline,95.82694663043478,3.0
+Murang'a,2018,long_rains,Maize,baseline,91.77425,2.0
+Murang'a,2018,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2018,long_rains,Sorghum,baseline,64.42466666666667,6.0
+Murang'a,2018,long_rains,Pearl millet,baseline,77.74667467948719,5.0
+Murang'a,2018,long_rains,Cowpea,baseline,86.04166794871794,4.0
+Murang'a,2018,long_rains,Irish potato,baseline,90.837125,3.0
+Murang'a,2018,short_rains,Maize,baseline,91.77425,2.0
+Murang'a,2018,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2018,short_rains,Sorghum,baseline,64.42933333333335,6.0
+Murang'a,2018,short_rains,Pearl millet,baseline,77.75170032051282,5.0
+Murang'a,2018,short_rains,Cowpea,baseline,86.04820128205128,4.0
+Murang'a,2018,short_rains,Irish potato,baseline,90.837125,3.0
+Machakos,2019,long_rains,Maize,baseline,100.0,1.0
+Machakos,2019,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2019,long_rains,Sorghum,baseline,70.0,6.0
+Machakos,2019,long_rains,Pearl millet,baseline,93.23376701923077,5.0
+Machakos,2019,long_rains,Cowpea,baseline,95.582,4.0
+Machakos,2019,long_rains,Irish potato,baseline,95.64809663043476,3.0
+Machakos,2019,short_rains,Maize,baseline,100.0,1.0
+Machakos,2019,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2019,short_rains,Sorghum,baseline,68.27000000000001,6.0
+Machakos,2019,short_rains,Pearl millet,baseline,90.36915163461538,5.0
+Machakos,2019,short_rains,Cowpea,baseline,91.858,4.0
+Machakos,2019,short_rains,Irish potato,baseline,95.64809663043476,3.0
+Murang'a,2019,long_rains,Maize,baseline,89.463165,3.0
+Murang'a,2019,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2019,long_rains,Sorghum,baseline,66.85133333333333,6.0
+Murang'a,2019,long_rains,Pearl millet,baseline,78.62669426282051,5.0
+Murang'a,2019,long_rains,Cowpea,baseline,88.90567397435898,4.0
+Murang'a,2019,long_rains,Irish potato,baseline,89.6815825,2.0
+Murang'a,2019,short_rains,Maize,baseline,89.463165,3.0
+Murang'a,2019,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2019,short_rains,Sorghum,baseline,64.518,6.0
+Murang'a,2019,short_rains,Pearl millet,baseline,76.11387375000001,5.0
+Murang'a,2019,short_rains,Cowpea,baseline,85.63900730769231,4.0
+Murang'a,2019,short_rains,Irish potato,baseline,89.6815825,2.0
+Machakos,2020,long_rains,Maize,baseline,100.0,1.0
+Machakos,2020,long_rains,Common bean,baseline,100.0,1.0
+Machakos,2020,long_rains,Sorghum,baseline,69.24066666666667,6.0
+Machakos,2020,long_rains,Pearl millet,baseline,93.13622246794873,5.0
+Machakos,2020,long_rains,Cowpea,baseline,93.21693333333334,4.0
+Machakos,2020,long_rains,Irish potato,baseline,96.79592163043478,3.0
+Machakos,2020,short_rains,Maize,baseline,100.0,1.0
+Machakos,2020,short_rains,Common bean,baseline,100.0,1.0
+Machakos,2020,short_rains,Sorghum,baseline,69.31066666666668,6.0
+Machakos,2020,short_rains,Pearl millet,baseline,93.21160708333333,5.0
+Machakos,2020,short_rains,Cowpea,baseline,93.31493333333333,4.0
+Machakos,2020,short_rains,Irish potato,baseline,96.79592163043478,3.0
+Murang'a,2020,long_rains,Maize,baseline,96.447625,2.0
+Murang'a,2020,long_rains,Common bean,baseline,100.0,1.0
+Murang'a,2020,long_rains,Sorghum,baseline,65.57733333333334,6.0
+Murang'a,2020,long_rains,Pearl millet,baseline,82.49303926282052,5.0
+Murang'a,2020,long_rains,Cowpea,baseline,88.08826666666667,4.0
+Murang'a,2020,long_rains,Irish potato,baseline,93.1738125,3.0
+Murang'a,2020,short_rains,Maize,baseline,96.447625,2.0
+Murang'a,2020,short_rains,Common bean,baseline,100.0,1.0
+Murang'a,2020,short_rains,Sorghum,baseline,64.57866666666666,6.0
+Murang'a,2020,short_rains,Pearl millet,baseline,81.41755208333333,5.0
+Murang'a,2020,short_rains,Cowpea,baseline,86.69013333333332,4.0
+Murang'a,2020,short_rains,Irish potato,baseline,93.1738125,3.0
+Machakos,2012,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2012,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2012,long_rains,Sorghum,temperature_emphasis,80.0,6.0
+Machakos,2012,long_rains,Pearl millet,temperature_emphasis,92.64553846153845,4.0
+Machakos,2012,long_rains,Cowpea,temperature_emphasis,90.61919999999998,5.0
+Machakos,2012,long_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Machakos,2012,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2012,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2012,short_rains,Sorghum,temperature_emphasis,77.678,6.0
+Machakos,2012,short_rains,Pearl millet,temperature_emphasis,90.76092307692308,4.0
+Machakos,2012,short_rains,Cowpea,temperature_emphasis,88.16919999999999,5.0
+Machakos,2012,short_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Murang'a,2012,long_rains,Maize,temperature_emphasis,99.35312,2.0
+Murang'a,2012,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2012,long_rains,Sorghum,temperature_emphasis,72.80599999999998,6.0
+Murang'a,2012,long_rains,Pearl millet,temperature_emphasis,81.30399384615384,5.0
+Murang'a,2012,long_rains,Cowpea,temperature_emphasis,81.3484,4.0
+Murang'a,2012,long_rains,Irish potato,temperature_emphasis,96.30989333333333,3.0
+Murang'a,2012,short_rains,Maize,temperature_emphasis,98.67962,2.0
+Murang'a,2012,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2012,short_rains,Sorghum,temperature_emphasis,70.958,6.0
+Murang'a,2012,short_rains,Pearl millet,temperature_emphasis,79.31384,4.0
+Murang'a,2012,short_rains,Cowpea,temperature_emphasis,78.7612,5.0
+Murang'a,2012,short_rains,Irish potato,temperature_emphasis,96.30989333333333,3.0
+Machakos,2013,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2013,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2013,long_rains,Sorghum,temperature_emphasis,78.30100000000002,6.0
+Machakos,2013,long_rains,Pearl millet,temperature_emphasis,90.57598115384616,4.0
+Machakos,2013,long_rains,Cowpea,temperature_emphasis,89.04140000000001,5.0
+Machakos,2013,long_rains,Irish potato,temperature_emphasis,97.98391608695653,3.0
+Machakos,2013,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2013,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2013,short_rains,Sorghum,temperature_emphasis,77.57300000000001,6.0
+Machakos,2013,short_rains,Pearl millet,temperature_emphasis,89.79198115384615,4.0
+Machakos,2013,short_rains,Cowpea,temperature_emphasis,88.0222,5.0
+Machakos,2013,short_rains,Irish potato,temperature_emphasis,97.98391608695653,3.0
+Murang'a,2013,long_rains,Maize,temperature_emphasis,98.32412,2.0
+Murang'a,2013,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2013,long_rains,Sorghum,temperature_emphasis,72.18299999999999,6.0
+Murang'a,2013,long_rains,Pearl millet,temperature_emphasis,79.86132076923076,5.0
+Murang'a,2013,long_rains,Cowpea,temperature_emphasis,80.47619999999999,4.0
+Murang'a,2013,long_rains,Irish potato,temperature_emphasis,95.79539333333334,3.0
+Murang'a,2013,short_rains,Maize,temperature_emphasis,97.62612,2.0
+Murang'a,2013,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2013,short_rains,Sorghum,temperature_emphasis,70.94399999999999,6.0
+Murang'a,2013,short_rains,Pearl millet,temperature_emphasis,78.52701307692308,5.0
+Murang'a,2013,short_rains,Cowpea,temperature_emphasis,78.7416,4.0
+Murang'a,2013,short_rains,Irish potato,temperature_emphasis,95.79539333333334,3.0
+Machakos,2014,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2014,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2014,long_rains,Sorghum,temperature_emphasis,89.17698,5.0
+Machakos,2014,long_rains,Pearl millet,temperature_emphasis,91.21323076923076,4.0
+Machakos,2014,long_rains,Cowpea,temperature_emphasis,88.7572,6.0
+Machakos,2014,long_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Machakos,2014,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2014,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2014,short_rains,Sorghum,temperature_emphasis,89.14898,5.0
+Machakos,2014,short_rains,Pearl millet,temperature_emphasis,91.18307692307692,4.0
+Machakos,2014,short_rains,Cowpea,temperature_emphasis,88.71799999999999,6.0
+Machakos,2014,short_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Murang'a,2014,long_rains,Maize,temperature_emphasis,100.0,1.0
+Murang'a,2014,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2014,long_rains,Sorghum,temperature_emphasis,72.001,6.0
+Murang'a,2014,long_rains,Pearl millet,temperature_emphasis,82.59245826923076,4.0
+Murang'a,2014,long_rains,Cowpea,temperature_emphasis,80.22139999999999,5.0
+Murang'a,2014,long_rains,Irish potato,temperature_emphasis,97.74681833333334,3.0
+Murang'a,2014,short_rains,Maize,temperature_emphasis,100.0,1.0
+Murang'a,2014,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2014,short_rains,Sorghum,temperature_emphasis,71.36399999999999,6.0
+Murang'a,2014,short_rains,Pearl millet,temperature_emphasis,81.90645826923075,4.0
+Murang'a,2014,short_rains,Cowpea,temperature_emphasis,79.32959999999999,5.0
+Murang'a,2014,short_rains,Irish potato,temperature_emphasis,97.74681833333334,3.0
+Machakos,2015,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2015,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2015,long_rains,Sorghum,temperature_emphasis,79.18299999999999,6.0
+Machakos,2015,long_rains,Pearl millet,temperature_emphasis,92.3816923076923,4.0
+Machakos,2015,long_rains,Cowpea,temperature_emphasis,90.27619999999999,5.0
+Machakos,2015,long_rains,Irish potato,temperature_emphasis,98.64664108695652,3.0
+Machakos,2015,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2015,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2015,short_rains,Sorghum,temperature_emphasis,78.78399999999999,6.0
+Machakos,2015,short_rains,Pearl millet,temperature_emphasis,91.952,4.0
+Machakos,2015,short_rains,Cowpea,temperature_emphasis,89.7176,5.0
+Machakos,2015,short_rains,Irish potato,temperature_emphasis,98.64664108695652,3.0
+Murang'a,2015,long_rains,Maize,temperature_emphasis,98.24686333333334,2.0
+Murang'a,2015,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2015,long_rains,Sorghum,temperature_emphasis,72.827,6.0
+Murang'a,2015,long_rains,Pearl millet,temperature_emphasis,80.49691673076923,5.0
+Murang'a,2015,long_rains,Cowpea,temperature_emphasis,81.37780000000001,4.0
+Murang'a,2015,long_rains,Irish potato,temperature_emphasis,95.756765,3.0
+Murang'a,2015,short_rains,Maize,temperature_emphasis,98.24686333333334,2.0
+Murang'a,2015,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2015,short_rains,Sorghum,temperature_emphasis,72.32300000000001,6.0
+Murang'a,2015,short_rains,Pearl millet,temperature_emphasis,79.95414749999999,5.0
+Murang'a,2015,short_rains,Cowpea,temperature_emphasis,80.6722,4.0
+Murang'a,2015,short_rains,Irish potato,temperature_emphasis,95.756765,3.0
+Machakos,2016,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2016,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2016,long_rains,Sorghum,temperature_emphasis,80.0,6.0
+Machakos,2016,long_rains,Pearl millet,temperature_emphasis,92.9470769230769,4.0
+Machakos,2016,long_rains,Cowpea,temperature_emphasis,91.0112,5.0
+Machakos,2016,long_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Machakos,2016,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2016,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2016,short_rains,Sorghum,temperature_emphasis,77.993,6.0
+Machakos,2016,short_rains,Pearl millet,temperature_emphasis,91.10015384615383,4.0
+Machakos,2016,short_rains,Cowpea,temperature_emphasis,88.61019999999999,5.0
+Machakos,2016,short_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Murang'a,2016,long_rains,Maize,temperature_emphasis,100.0,1.0
+Murang'a,2016,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2016,long_rains,Sorghum,temperature_emphasis,73.702,6.0
+Murang'a,2016,long_rains,Pearl millet,temperature_emphasis,85.13014942307692,4.0
+Murang'a,2016,long_rains,Cowpea,temperature_emphasis,82.60279999999999,5.0
+Murang'a,2016,long_rains,Irish potato,temperature_emphasis,98.21738166666667,3.0
+Murang'a,2016,short_rains,Maize,temperature_emphasis,100.0,1.0
+Murang'a,2016,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2016,short_rains,Sorghum,temperature_emphasis,71.36399999999999,6.0
+Murang'a,2016,short_rains,Pearl millet,temperature_emphasis,82.61230326923076,4.0
+Murang'a,2016,short_rains,Cowpea,temperature_emphasis,79.32959999999999,5.0
+Murang'a,2016,short_rains,Irish potato,temperature_emphasis,98.21738166666667,3.0
+Machakos,2017,long_rains,Maize,temperature_emphasis,98.06932,4.0
+Machakos,2017,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2017,long_rains,Sorghum,temperature_emphasis,100.0,1.0
+Machakos,2017,long_rains,Pearl millet,temperature_emphasis,93.23353846153844,5.0
+Machakos,2017,long_rains,Cowpea,temperature_emphasis,91.38359999999999,6.0
+Machakos,2017,long_rains,Irish potato,temperature_emphasis,99.43782608695652,3.0
+Machakos,2017,short_rains,Maize,temperature_emphasis,98.06932,4.0
+Machakos,2017,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2017,short_rains,Sorghum,temperature_emphasis,98.36399999999999,3.0
+Machakos,2017,short_rains,Pearl millet,temperature_emphasis,91.4996923076923,5.0
+Machakos,2017,short_rains,Cowpea,temperature_emphasis,89.12959999999998,6.0
+Machakos,2017,short_rains,Irish potato,temperature_emphasis,99.43782608695652,2.0
+Murang'a,2017,long_rains,Maize,temperature_emphasis,100.0,1.0
+Murang'a,2017,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2017,long_rains,Sorghum,temperature_emphasis,73.80699999999999,6.0
+Murang'a,2017,long_rains,Pearl millet,temperature_emphasis,86.59215384615382,4.0
+Murang'a,2017,long_rains,Cowpea,temperature_emphasis,82.7498,5.0
+Murang'a,2017,long_rains,Irish potato,temperature_emphasis,99.08353833333334,3.0
+Murang'a,2017,short_rains,Maize,temperature_emphasis,100.0,1.0
+Murang'a,2017,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2017,short_rains,Sorghum,temperature_emphasis,71.903,6.0
+Murang'a,2017,short_rains,Pearl millet,temperature_emphasis,84.5416923076923,4.0
+Murang'a,2017,short_rains,Cowpea,temperature_emphasis,80.08420000000001,5.0
+Murang'a,2017,short_rains,Irish potato,temperature_emphasis,99.08353833333334,3.0
+Machakos,2018,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2018,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2018,long_rains,Sorghum,temperature_emphasis,77.15299999999999,6.0
+Machakos,2018,long_rains,Pearl millet,temperature_emphasis,88.19074596153845,4.0
+Machakos,2018,long_rains,Cowpea,temperature_emphasis,87.4342,5.0
+Machakos,2018,long_rains,Irish potato,temperature_emphasis,97.21796442028986,3.0
+Machakos,2018,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2018,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2018,short_rains,Sorghum,temperature_emphasis,77.951,6.0
+Machakos,2018,short_rains,Pearl millet,temperature_emphasis,89.05013057692307,4.0
+Machakos,2018,short_rains,Cowpea,temperature_emphasis,88.5514,5.0
+Machakos,2018,short_rains,Irish potato,temperature_emphasis,97.21796442028986,3.0
+Murang'a,2018,long_rains,Maize,temperature_emphasis,94.51616666666666,2.0
+Murang'a,2018,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2018,long_rains,Sorghum,temperature_emphasis,71.637,6.0
+Murang'a,2018,long_rains,Pearl millet,temperature_emphasis,76.41735576923077,5.0
+Murang'a,2018,long_rains,Cowpea,temperature_emphasis,79.42322307692308,4.0
+Murang'a,2018,long_rains,Irish potato,temperature_emphasis,93.89141666666667,3.0
+Murang'a,2018,short_rains,Maize,temperature_emphasis,94.51616666666666,2.0
+Murang'a,2018,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2018,short_rains,Sorghum,temperature_emphasis,71.644,6.0
+Murang'a,2018,short_rains,Pearl millet,temperature_emphasis,76.42489423076924,5.0
+Murang'a,2018,short_rains,Cowpea,temperature_emphasis,79.43302307692309,4.0
+Murang'a,2018,short_rains,Irish potato,temperature_emphasis,93.89141666666667,3.0
+Machakos,2019,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2019,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2019,long_rains,Sorghum,temperature_emphasis,80.0,6.0
+Machakos,2019,long_rains,Pearl millet,temperature_emphasis,92.58020365384614,5.0
+Machakos,2019,long_rains,Cowpea,temperature_emphasis,93.37299999999999,4.0
+Machakos,2019,long_rains,Irish potato,temperature_emphasis,97.09873108695652,3.0
+Machakos,2019,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2019,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2019,short_rains,Sorghum,temperature_emphasis,77.405,6.0
+Machakos,2019,short_rains,Pearl millet,temperature_emphasis,88.28328057692308,4.0
+Machakos,2019,short_rains,Cowpea,temperature_emphasis,87.787,5.0
+Machakos,2019,short_rains,Irish potato,temperature_emphasis,97.09873108695652,3.0
+Murang'a,2019,long_rains,Maize,temperature_emphasis,92.97544333333333,3.0
+Murang'a,2019,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2019,long_rains,Sorghum,temperature_emphasis,75.27699999999999,6.0
+Murang'a,2019,long_rains,Pearl millet,temperature_emphasis,79.18181326923076,5.0
+Murang'a,2019,long_rains,Cowpea,temperature_emphasis,84.16367153846153,4.0
+Murang'a,2019,long_rains,Irish potato,temperature_emphasis,93.121055,2.0
+Murang'a,2019,short_rains,Maize,temperature_emphasis,92.97544333333333,3.0
+Murang'a,2019,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2019,short_rains,Sorghum,temperature_emphasis,71.777,6.0
+Murang'a,2019,short_rains,Pearl millet,temperature_emphasis,75.4125825,5.0
+Murang'a,2019,short_rains,Cowpea,temperature_emphasis,79.26367153846155,4.0
+Murang'a,2019,short_rains,Irish potato,temperature_emphasis,93.121055,2.0
+Machakos,2020,long_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2020,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2020,long_rains,Sorghum,temperature_emphasis,78.861,6.0
+Machakos,2020,long_rains,Pearl millet,temperature_emphasis,90.99910557692309,4.0
+Machakos,2020,long_rains,Cowpea,temperature_emphasis,89.8254,5.0
+Machakos,2020,long_rains,Irish potato,temperature_emphasis,97.86394775362318,3.0
+Machakos,2020,short_rains,Maize,temperature_emphasis,100.0,1.0
+Machakos,2020,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Machakos,2020,short_rains,Sorghum,temperature_emphasis,78.96600000000001,6.0
+Machakos,2020,short_rains,Pearl millet,temperature_emphasis,91.1121825,4.0
+Machakos,2020,short_rains,Cowpea,temperature_emphasis,89.9724,5.0
+Machakos,2020,short_rains,Irish potato,temperature_emphasis,97.86394775362318,3.0
+Murang'a,2020,long_rains,Maize,temperature_emphasis,97.63175,2.0
+Murang'a,2020,long_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2020,long_rains,Sorghum,temperature_emphasis,73.36599999999999,6.0
+Murang'a,2020,long_rains,Pearl millet,temperature_emphasis,80.61604326923077,5.0
+Murang'a,2020,long_rains,Cowpea,temperature_emphasis,82.13239999999999,4.0
+Murang'a,2020,long_rains,Irish potato,temperature_emphasis,95.44920833333333,3.0
+Murang'a,2020,short_rains,Maize,temperature_emphasis,97.63175,2.0
+Murang'a,2020,short_rains,Common bean,temperature_emphasis,100.0,1.0
+Murang'a,2020,short_rains,Sorghum,temperature_emphasis,71.868,6.0
+Murang'a,2020,short_rains,Pearl millet,temperature_emphasis,79.00281249999999,5.0
+Murang'a,2020,short_rains,Cowpea,temperature_emphasis,80.03519999999997,4.0
+Murang'a,2020,short_rains,Irish potato,temperature_emphasis,95.44920833333333,3.0
+Machakos,2012,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2012,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2012,long_rains,Sorghum,rainfall_emphasis,50.0,6.0
+Machakos,2012,long_rains,Pearl millet,rainfall_emphasis,96.93564102564102,4.0
+Machakos,2012,long_rains,Cowpea,rainfall_emphasis,96.09133333333332,5.0
+Machakos,2012,long_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Machakos,2012,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2012,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2012,short_rains,Sorghum,rainfall_emphasis,49.0325,6.0
+Machakos,2012,short_rains,Pearl millet,rainfall_emphasis,96.15038461538461,4.0
+Machakos,2012,short_rains,Cowpea,rainfall_emphasis,95.0705,5.0
+Machakos,2012,short_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Murang'a,2012,long_rains,Maize,rainfall_emphasis,98.3828,2.0
+Murang'a,2012,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2012,long_rains,Sorghum,rainfall_emphasis,47.0025,6.0
+Murang'a,2012,long_rains,Pearl millet,rainfall_emphasis,83.43883076923078,5.0
+Murang'a,2012,long_rains,Cowpea,rainfall_emphasis,92.2285,3.0
+Murang'a,2012,long_rains,Irish potato,rainfall_emphasis,90.77473333333333,4.0
+Murang'a,2012,short_rains,Maize,rainfall_emphasis,98.102175,2.0
+Murang'a,2012,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2012,short_rains,Sorghum,rainfall_emphasis,46.2325,6.0
+Murang'a,2012,short_rains,Pearl millet,rainfall_emphasis,82.6096,5.0
+Murang'a,2012,short_rains,Cowpea,rainfall_emphasis,91.1505,3.0
+Murang'a,2012,short_rains,Irish potato,rainfall_emphasis,90.77473333333333,4.0
+Machakos,2013,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2013,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2013,long_rains,Sorghum,rainfall_emphasis,49.29208333333334,6.0
+Machakos,2013,long_rains,Pearl millet,rainfall_emphasis,94.2902733974359,5.0
+Machakos,2013,long_rains,Cowpea,rainfall_emphasis,95.43391666666668,4.0
+Machakos,2013,long_rains,Irish potato,rainfall_emphasis,95.66250760869566,3.0
+Machakos,2013,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2013,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2013,short_rains,Sorghum,rainfall_emphasis,48.988749999999996,6.0
+Machakos,2013,short_rains,Pearl millet,rainfall_emphasis,93.96360673076923,5.0
+Machakos,2013,short_rains,Cowpea,rainfall_emphasis,95.00925,4.0
+Machakos,2013,short_rains,Irish potato,rainfall_emphasis,95.66250760869566,3.0
+Murang'a,2013,long_rains,Maize,rainfall_emphasis,95.8103,2.0
+Murang'a,2013,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2013,long_rains,Sorghum,rainfall_emphasis,46.742916666666666,6.0
+Murang'a,2013,long_rains,Pearl millet,rainfall_emphasis,81.22990448717948,5.0
+Murang'a,2013,long_rains,Cowpea,rainfall_emphasis,91.86508333333333,3.0
+Murang'a,2013,long_rains,Irish potato,rainfall_emphasis,89.48848333333333,4.0
+Murang'a,2013,short_rains,Maize,rainfall_emphasis,95.51946666666666,2.0
+Murang'a,2013,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2013,short_rains,Sorghum,rainfall_emphasis,46.22666666666667,6.0
+Murang'a,2013,short_rains,Pearl millet,rainfall_emphasis,80.67394294871795,5.0
+Murang'a,2013,short_rains,Cowpea,rainfall_emphasis,91.14233333333334,3.0
+Murang'a,2013,short_rains,Irish potato,rainfall_emphasis,89.48848333333333,4.0
+Machakos,2014,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2014,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2014,long_rains,Sorghum,rainfall_emphasis,76.90495,6.0
+Machakos,2014,long_rains,Pearl millet,rainfall_emphasis,96.33884615384615,4.0
+Machakos,2014,long_rains,Cowpea,rainfall_emphasis,95.3155,5.0
+Machakos,2014,long_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Machakos,2014,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2014,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2014,short_rains,Sorghum,rainfall_emphasis,76.89328333333333,6.0
+Machakos,2014,short_rains,Pearl millet,rainfall_emphasis,96.32628205128205,4.0
+Machakos,2014,short_rains,Cowpea,rainfall_emphasis,95.29916666666666,5.0
+Machakos,2014,short_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Murang'a,2014,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Murang'a,2014,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2014,long_rains,Sorghum,rainfall_emphasis,46.66708333333334,6.0
+Murang'a,2014,long_rains,Pearl millet,rainfall_emphasis,88.46608157051281,5.0
+Murang'a,2014,long_rains,Cowpea,rainfall_emphasis,91.75891666666666,4.0
+Murang'a,2014,long_rains,Irish potato,rainfall_emphasis,94.36704583333334,3.0
+Murang'a,2014,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Murang'a,2014,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2014,short_rains,Sorghum,rainfall_emphasis,46.401666666666664,6.0
+Murang'a,2014,short_rains,Pearl millet,rainfall_emphasis,88.18024823717948,5.0
+Murang'a,2014,short_rains,Cowpea,rainfall_emphasis,91.38733333333333,4.0
+Murang'a,2014,short_rains,Irish potato,rainfall_emphasis,94.36704583333334,3.0
+Machakos,2015,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2015,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2015,long_rains,Sorghum,rainfall_emphasis,49.65958333333333,6.0
+Machakos,2015,long_rains,Pearl millet,rainfall_emphasis,96.82570512820513,4.0
+Machakos,2015,long_rains,Cowpea,rainfall_emphasis,95.94841666666666,5.0
+Machakos,2015,long_rains,Irish potato,rainfall_emphasis,97.31932010869566,3.0
+Machakos,2015,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2015,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2015,short_rains,Sorghum,rainfall_emphasis,49.493333333333325,6.0
+Machakos,2015,short_rains,Pearl millet,rainfall_emphasis,96.64666666666668,4.0
+Machakos,2015,short_rains,Cowpea,rainfall_emphasis,95.71566666666666,5.0
+Machakos,2015,short_rains,Irish potato,rainfall_emphasis,97.31932010869566,3.0
+Murang'a,2015,long_rains,Maize,rainfall_emphasis,95.61715833333335,2.0
+Murang'a,2015,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2015,long_rains,Sorghum,rainfall_emphasis,47.011250000000004,6.0
+Murang'a,2015,long_rains,Pearl millet,rainfall_emphasis,81.37402259615385,5.0
+Murang'a,2015,long_rains,Cowpea,rainfall_emphasis,92.24075,3.0
+Murang'a,2015,long_rains,Irish potato,rainfall_emphasis,89.3919125,4.0
+Murang'a,2015,short_rains,Maize,rainfall_emphasis,95.61715833333335,2.0
+Murang'a,2015,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2015,short_rains,Sorghum,rainfall_emphasis,46.801249999999996,6.0
+Murang'a,2015,short_rains,Pearl millet,rainfall_emphasis,81.14786875,5.0
+Murang'a,2015,short_rains,Cowpea,rainfall_emphasis,91.94675,3.0
+Murang'a,2015,short_rains,Irish potato,rainfall_emphasis,89.3919125,4.0
+Machakos,2016,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2016,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2016,long_rains,Sorghum,rainfall_emphasis,50.0,6.0
+Machakos,2016,long_rains,Pearl millet,rainfall_emphasis,97.06128205128205,4.0
+Machakos,2016,long_rains,Cowpea,rainfall_emphasis,96.25466666666667,5.0
+Machakos,2016,long_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Machakos,2016,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2016,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2016,short_rains,Sorghum,rainfall_emphasis,49.16375,6.0
+Machakos,2016,short_rains,Pearl millet,rainfall_emphasis,96.29173076923077,4.0
+Machakos,2016,short_rains,Cowpea,rainfall_emphasis,95.25425,5.0
+Machakos,2016,short_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Murang'a,2016,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Murang'a,2016,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2016,long_rains,Sorghum,rainfall_emphasis,47.37583333333333,6.0
+Murang'a,2016,long_rains,Pearl millet,rainfall_emphasis,90.99396330128205,5.0
+Murang'a,2016,long_rains,Cowpea,rainfall_emphasis,92.75116666666666,4.0
+Murang'a,2016,long_rains,Irish potato,rainfall_emphasis,95.54345416666666,3.0
+Murang'a,2016,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Murang'a,2016,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2016,short_rains,Sorghum,rainfall_emphasis,46.401666666666664,6.0
+Murang'a,2016,short_rains,Pearl millet,rainfall_emphasis,89.94486073717948,5.0
+Murang'a,2016,short_rains,Cowpea,rainfall_emphasis,91.38733333333333,4.0
+Murang'a,2016,short_rains,Irish potato,rainfall_emphasis,95.54345416666666,3.0
+Machakos,2017,long_rains,Maize,rainfall_emphasis,95.17330000000001,6.0
+Machakos,2017,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2017,long_rains,Sorghum,rainfall_emphasis,100.0,1.0
+Machakos,2017,long_rains,Pearl millet,rainfall_emphasis,97.18064102564102,4.0
+Machakos,2017,long_rains,Cowpea,rainfall_emphasis,96.40983333333332,5.0
+Machakos,2017,long_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Machakos,2017,short_rains,Maize,rainfall_emphasis,95.17330000000001,6.0
+Machakos,2017,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2017,short_rains,Sorghum,rainfall_emphasis,99.31833333333333,2.0
+Machakos,2017,short_rains,Pearl millet,rainfall_emphasis,96.45820512820512,4.0
+Machakos,2017,short_rains,Cowpea,rainfall_emphasis,95.47066666666666,5.0
+Machakos,2017,short_rains,Irish potato,rainfall_emphasis,99.29728260869565,3.0
+Murang'a,2017,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Murang'a,2017,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2017,long_rains,Sorghum,rainfall_emphasis,47.41958333333333,6.0
+Murang'a,2017,long_rains,Pearl millet,rainfall_emphasis,94.41339743589742,4.0
+Murang'a,2017,long_rains,Cowpea,rainfall_emphasis,92.81241666666666,5.0
+Murang'a,2017,long_rains,Irish potato,rainfall_emphasis,97.70884583333334,3.0
+Murang'a,2017,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Murang'a,2017,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2017,short_rains,Sorghum,rainfall_emphasis,46.62625,6.0
+Murang'a,2017,short_rains,Pearl millet,rainfall_emphasis,93.55903846153846,4.0
+Murang'a,2017,short_rains,Cowpea,rainfall_emphasis,91.70175,5.0
+Murang'a,2017,short_rains,Irish potato,rainfall_emphasis,97.70884583333334,3.0
+Machakos,2018,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2018,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2018,long_rains,Sorghum,rainfall_emphasis,48.81375,6.0
+Machakos,2018,long_rains,Pearl millet,rainfall_emphasis,90.90282644230768,5.0
+Machakos,2018,long_rains,Cowpea,rainfall_emphasis,94.76425,3.0
+Machakos,2018,long_rains,Irish potato,rainfall_emphasis,93.74762844202898,4.0
+Machakos,2018,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2018,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2018,short_rains,Sorghum,rainfall_emphasis,49.146249999999995,6.0
+Machakos,2018,short_rains,Pearl millet,rainfall_emphasis,91.26090336538462,5.0
+Machakos,2018,short_rains,Cowpea,rainfall_emphasis,95.22975,3.0
+Machakos,2018,short_rains,Irish potato,rainfall_emphasis,93.74762844202898,4.0
+Murang'a,2018,long_rains,Maize,rainfall_emphasis,86.29041666666666,3.0
+Murang'a,2018,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2018,long_rains,Sorghum,rainfall_emphasis,46.51541666666667,6.0
+Murang'a,2018,long_rains,Pearl millet,rainfall_emphasis,73.84499198717948,5.0
+Murang'a,2018,long_rains,Cowpea,rainfall_emphasis,90.82514102564103,2.0
+Murang'a,2018,long_rains,Irish potato,rainfall_emphasis,84.72854166666667,4.0
+Murang'a,2018,short_rains,Maize,rainfall_emphasis,86.29041666666666,3.0
+Murang'a,2018,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2018,short_rains,Sorghum,rainfall_emphasis,46.51833333333333,6.0
+Murang'a,2018,short_rains,Pearl millet,rainfall_emphasis,73.84813301282051,5.0
+Murang'a,2018,short_rains,Cowpea,rainfall_emphasis,90.82922435897437,2.0
+Murang'a,2018,short_rains,Irish potato,rainfall_emphasis,84.72854166666667,4.0
+Machakos,2019,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2019,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2019,long_rains,Sorghum,rainfall_emphasis,50.0,6.0
+Machakos,2019,long_rains,Pearl millet,rainfall_emphasis,92.35916298076923,5.0
+Machakos,2019,long_rains,Cowpea,rainfall_emphasis,97.23875,3.0
+Machakos,2019,long_rains,Irish potato,rainfall_emphasis,93.44954510869566,4.0
+Machakos,2019,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2019,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2019,short_rains,Sorghum,rainfall_emphasis,48.91875,6.0
+Machakos,2019,short_rains,Pearl millet,rainfall_emphasis,90.56877836538462,5.0
+Machakos,2019,short_rains,Cowpea,rainfall_emphasis,94.91125,3.0
+Machakos,2019,short_rains,Irish potato,rainfall_emphasis,93.44954510869566,4.0
+Murang'a,2019,long_rains,Maize,rainfall_emphasis,82.43860833333333,4.0
+Murang'a,2019,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2019,long_rains,Sorghum,rainfall_emphasis,48.03208333333333,6.0
+Murang'a,2019,long_rains,Pearl millet,rainfall_emphasis,72.58946907051282,5.0
+Murang'a,2019,long_rains,Cowpea,rainfall_emphasis,92.05959551282052,2.0
+Murang'a,2019,long_rains,Irish potato,rainfall_emphasis,82.8026375,3.0
+Murang'a,2019,short_rains,Maize,rainfall_emphasis,82.43860833333333,4.0
+Murang'a,2019,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2019,short_rains,Sorghum,rainfall_emphasis,46.573750000000004,6.0
+Murang'a,2019,short_rains,Pearl millet,rainfall_emphasis,71.01895625,5.0
+Murang'a,2019,short_rains,Cowpea,rainfall_emphasis,90.01792884615385,2.0
+Murang'a,2019,short_rains,Irish potato,rainfall_emphasis,82.8026375,3.0
+Machakos,2020,long_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2020,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2020,long_rains,Sorghum,rainfall_emphasis,49.52541666666667,6.0
+Machakos,2020,long_rains,Pearl millet,rainfall_emphasis,94.09167419871795,5.0
+Machakos,2020,long_rains,Cowpea,rainfall_emphasis,95.76058333333333,3.0
+Machakos,2020,long_rains,Irish potato,rainfall_emphasis,95.36258677536232,4.0
+Machakos,2020,short_rains,Maize,rainfall_emphasis,100.0,1.0
+Machakos,2020,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Machakos,2020,short_rains,Sorghum,rainfall_emphasis,49.569166666666675,6.0
+Machakos,2020,short_rains,Pearl millet,rainfall_emphasis,94.13878958333333,5.0
+Machakos,2020,short_rains,Cowpea,rainfall_emphasis,95.82183333333333,3.0
+Machakos,2020,short_rains,Irish potato,rainfall_emphasis,95.36258677536232,4.0
+Murang'a,2020,long_rains,Maize,rainfall_emphasis,94.079375,2.0
+Murang'a,2020,long_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2020,long_rains,Sorghum,rainfall_emphasis,47.23583333333333,6.0
+Murang'a,2020,long_rains,Pearl millet,rainfall_emphasis,80.46254407051282,5.0
+Murang'a,2020,long_rains,Cowpea,rainfall_emphasis,92.55516666666666,3.0
+Murang'a,2020,long_rains,Irish potato,rainfall_emphasis,88.62302083333333,4.0
+Murang'a,2020,short_rains,Maize,rainfall_emphasis,94.079375,2.0
+Murang'a,2020,short_rains,Common bean,rainfall_emphasis,100.0,1.0
+Murang'a,2020,short_rains,Sorghum,rainfall_emphasis,46.611666666666665,6.0
+Murang'a,2020,short_rains,Pearl millet,rainfall_emphasis,79.79036458333333,5.0
+Murang'a,2020,short_rains,Cowpea,rainfall_emphasis,91.68133333333333,3.0
+Murang'a,2020,short_rains,Irish potato,rainfall_emphasis,88.62302083333333,4.0
+Machakos,2012,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2012,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2012,long_rains,Sorghum,soil_emphasis,75.0,6.0
+Machakos,2012,long_rains,Pearl millet,soil_emphasis,96.93564102564102,4.0
+Machakos,2012,long_rains,Cowpea,soil_emphasis,96.09133333333332,5.0
+Machakos,2012,long_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Machakos,2012,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2012,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2012,short_rains,Sorghum,soil_emphasis,74.0325,6.0
+Machakos,2012,short_rains,Pearl millet,soil_emphasis,96.15038461538461,4.0
+Machakos,2012,short_rains,Cowpea,soil_emphasis,95.0705,5.0
+Machakos,2012,short_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Murang'a,2012,long_rains,Maize,soil_emphasis,99.1914,2.0
+Murang'a,2012,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2012,long_rains,Sorghum,soil_emphasis,72.0025,6.0
+Murang'a,2012,long_rains,Pearl millet,soil_emphasis,88.70153076923077,5.0
+Murang'a,2012,long_rains,Cowpea,soil_emphasis,92.2285,4.0
+Murang'a,2012,long_rains,Irish potato,soil_emphasis,95.38736666666667,3.0
+Murang'a,2012,short_rains,Maize,soil_emphasis,98.910775,2.0
+Murang'a,2012,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2012,short_rains,Sorghum,soil_emphasis,71.2325,6.0
+Murang'a,2012,short_rains,Pearl millet,soil_emphasis,87.8723,5.0
+Murang'a,2012,short_rains,Cowpea,soil_emphasis,91.1505,4.0
+Murang'a,2012,short_rains,Irish potato,soil_emphasis,95.38736666666667,3.0
+Machakos,2013,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2013,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2013,long_rains,Sorghum,soil_emphasis,74.29208333333334,6.0
+Machakos,2013,long_rains,Pearl millet,soil_emphasis,95.3601046474359,5.0
+Machakos,2013,long_rains,Cowpea,soil_emphasis,95.43391666666668,4.0
+Machakos,2013,long_rains,Irish potato,soil_emphasis,96.77717771739131,3.0
+Machakos,2013,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2013,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2013,short_rains,Sorghum,soil_emphasis,73.98875,6.0
+Machakos,2013,short_rains,Pearl millet,soil_emphasis,95.03343798076924,4.0
+Machakos,2013,short_rains,Cowpea,soil_emphasis,95.00925,5.0
+Machakos,2013,short_rains,Irish potato,soil_emphasis,96.77717771739131,3.0
+Murang'a,2013,long_rains,Maize,soil_emphasis,97.90514999999999,2.0
+Murang'a,2013,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2013,long_rains,Sorghum,soil_emphasis,71.74291666666667,6.0
+Murang'a,2013,long_rains,Pearl millet,soil_emphasis,87.45729198717949,5.0
+Murang'a,2013,long_rains,Cowpea,soil_emphasis,91.86508333333333,4.0
+Murang'a,2013,long_rains,Irish potato,soil_emphasis,94.74424166666667,3.0
+Murang'a,2013,short_rains,Maize,soil_emphasis,97.61431666666667,2.0
+Murang'a,2013,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2013,short_rains,Sorghum,soil_emphasis,71.22666666666666,6.0
+Murang'a,2013,short_rains,Pearl millet,soil_emphasis,86.90133044871794,5.0
+Murang'a,2013,short_rains,Cowpea,soil_emphasis,91.14233333333334,4.0
+Murang'a,2013,short_rains,Irish potato,soil_emphasis,94.74424166666667,3.0
+Machakos,2014,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2014,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2014,long_rains,Sorghum,soil_emphasis,88.056225,6.0
+Machakos,2014,long_rains,Pearl millet,soil_emphasis,96.33884615384615,4.0
+Machakos,2014,long_rains,Cowpea,soil_emphasis,95.3155,5.0
+Machakos,2014,long_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Machakos,2014,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2014,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2014,short_rains,Sorghum,soil_emphasis,88.04455833333333,6.0
+Machakos,2014,short_rains,Pearl millet,soil_emphasis,96.32628205128205,4.0
+Machakos,2014,short_rains,Cowpea,soil_emphasis,95.29916666666666,5.0
+Machakos,2014,short_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Murang'a,2014,long_rains,Maize,soil_emphasis,100.0,1.0
+Murang'a,2014,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2014,long_rains,Sorghum,soil_emphasis,71.66708333333334,6.0
+Murang'a,2014,long_rains,Pearl millet,soil_emphasis,91.03454719551281,5.0
+Murang'a,2014,long_rains,Cowpea,soil_emphasis,91.75891666666666,4.0
+Murang'a,2014,long_rains,Irish potato,soil_emphasis,97.18352291666667,3.0
+Murang'a,2014,short_rains,Maize,soil_emphasis,100.0,1.0
+Murang'a,2014,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2014,short_rains,Sorghum,soil_emphasis,71.40166666666667,6.0
+Murang'a,2014,short_rains,Pearl millet,soil_emphasis,90.74871386217949,5.0
+Murang'a,2014,short_rains,Cowpea,soil_emphasis,91.38733333333333,4.0
+Murang'a,2014,short_rains,Irish potato,soil_emphasis,97.18352291666667,3.0
+Machakos,2015,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2015,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2015,long_rains,Sorghum,soil_emphasis,74.65958333333333,6.0
+Machakos,2015,long_rains,Pearl millet,soil_emphasis,96.82570512820513,4.0
+Machakos,2015,long_rains,Cowpea,soil_emphasis,95.94841666666666,5.0
+Machakos,2015,long_rains,Irish potato,soil_emphasis,97.60558396739131,3.0
+Machakos,2015,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2015,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2015,short_rains,Sorghum,soil_emphasis,74.49333333333333,6.0
+Machakos,2015,short_rains,Pearl millet,soil_emphasis,96.64666666666668,4.0
+Machakos,2015,short_rains,Cowpea,soil_emphasis,95.71566666666666,5.0
+Machakos,2015,short_rains,Irish potato,soil_emphasis,97.60558396739131,3.0
+Murang'a,2015,long_rains,Maize,soil_emphasis,97.80857916666668,2.0
+Murang'a,2015,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2015,long_rains,Sorghum,soil_emphasis,72.01125,6.0
+Murang'a,2015,long_rains,Pearl millet,soil_emphasis,87.67383822115384,5.0
+Murang'a,2015,long_rains,Cowpea,soil_emphasis,92.24075,4.0
+Murang'a,2015,long_rains,Irish potato,soil_emphasis,94.69595625,3.0
+Murang'a,2015,short_rains,Maize,soil_emphasis,97.80857916666668,2.0
+Murang'a,2015,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2015,short_rains,Sorghum,soil_emphasis,71.80125,6.0
+Murang'a,2015,short_rains,Pearl millet,soil_emphasis,87.447684375,5.0
+Murang'a,2015,short_rains,Cowpea,soil_emphasis,91.94675,4.0
+Murang'a,2015,short_rains,Irish potato,soil_emphasis,94.69595625,3.0
+Machakos,2016,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2016,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2016,long_rains,Sorghum,soil_emphasis,75.0,6.0
+Machakos,2016,long_rains,Pearl millet,soil_emphasis,97.06128205128205,4.0
+Machakos,2016,long_rains,Cowpea,soil_emphasis,96.25466666666667,5.0
+Machakos,2016,long_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Machakos,2016,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2016,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2016,short_rains,Sorghum,soil_emphasis,74.16375,6.0
+Machakos,2016,short_rains,Pearl millet,soil_emphasis,96.29173076923077,4.0
+Machakos,2016,short_rains,Cowpea,soil_emphasis,95.25425,5.0
+Machakos,2016,short_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Murang'a,2016,long_rains,Maize,soil_emphasis,100.0,1.0
+Murang'a,2016,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2016,long_rains,Sorghum,soil_emphasis,72.37583333333333,6.0
+Murang'a,2016,long_rains,Pearl millet,soil_emphasis,92.68012267628205,5.0
+Murang'a,2016,long_rains,Cowpea,soil_emphasis,92.75116666666666,4.0
+Murang'a,2016,long_rains,Irish potato,soil_emphasis,97.77172708333333,3.0
+Murang'a,2016,short_rains,Maize,soil_emphasis,100.0,1.0
+Murang'a,2016,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2016,short_rains,Sorghum,soil_emphasis,71.40166666666667,6.0
+Murang'a,2016,short_rains,Pearl millet,soil_emphasis,91.63102011217948,4.0
+Murang'a,2016,short_rains,Cowpea,soil_emphasis,91.38733333333333,5.0
+Murang'a,2016,short_rains,Irish potato,soil_emphasis,97.77172708333333,3.0
+Machakos,2017,long_rains,Maize,soil_emphasis,97.58665,4.0
+Machakos,2017,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2017,long_rains,Sorghum,soil_emphasis,100.0,1.0
+Machakos,2017,long_rains,Pearl millet,soil_emphasis,97.18064102564102,5.0
+Machakos,2017,long_rains,Cowpea,soil_emphasis,96.40983333333332,6.0
+Machakos,2017,long_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Machakos,2017,short_rains,Maize,soil_emphasis,97.58665,4.0
+Machakos,2017,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2017,short_rains,Sorghum,soil_emphasis,99.31833333333333,2.0
+Machakos,2017,short_rains,Pearl millet,soil_emphasis,96.45820512820512,5.0
+Machakos,2017,short_rains,Cowpea,soil_emphasis,95.47066666666666,6.0
+Machakos,2017,short_rains,Irish potato,soil_emphasis,98.5945652173913,3.0
+Murang'a,2017,long_rains,Maize,soil_emphasis,100.0,1.0
+Murang'a,2017,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2017,long_rains,Sorghum,soil_emphasis,72.41958333333332,6.0
+Murang'a,2017,long_rains,Pearl millet,soil_emphasis,94.41339743589742,4.0
+Murang'a,2017,long_rains,Cowpea,soil_emphasis,92.81241666666666,5.0
+Murang'a,2017,long_rains,Irish potato,soil_emphasis,98.85442291666666,3.0
+Murang'a,2017,short_rains,Maize,soil_emphasis,100.0,1.0
+Murang'a,2017,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2017,short_rains,Sorghum,soil_emphasis,71.62625,6.0
+Murang'a,2017,short_rains,Pearl millet,soil_emphasis,93.55903846153846,4.0
+Murang'a,2017,short_rains,Cowpea,soil_emphasis,91.70175,5.0
+Murang'a,2017,short_rains,Irish potato,soil_emphasis,98.85442291666666,3.0
+Machakos,2018,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2018,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2018,long_rains,Sorghum,soil_emphasis,73.81375,6.0
+Machakos,2018,long_rains,Pearl millet,soil_emphasis,93.4088170673077,5.0
+Machakos,2018,long_rains,Cowpea,soil_emphasis,94.76425,4.0
+Machakos,2018,long_rains,Irish potato,soil_emphasis,95.81973813405796,3.0
+Machakos,2018,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2018,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2018,short_rains,Sorghum,soil_emphasis,74.14625,6.0
+Machakos,2018,short_rains,Pearl millet,soil_emphasis,93.76689399038462,5.0
+Machakos,2018,short_rains,Cowpea,soil_emphasis,95.22975,4.0
+Machakos,2018,short_rains,Irish potato,soil_emphasis,95.81973813405796,3.0
+Murang'a,2018,long_rains,Maize,soil_emphasis,93.14520833333333,2.0
+Murang'a,2018,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2018,long_rains,Sorghum,soil_emphasis,71.51541666666667,6.0
+Murang'a,2018,long_rains,Pearl millet,soil_emphasis,83.64233573717948,5.0
+Murang'a,2018,long_rains,Cowpea,soil_emphasis,91.18586217948717,4.0
+Murang'a,2018,long_rains,Irish potato,soil_emphasis,92.36427083333334,3.0
+Murang'a,2018,short_rains,Maize,soil_emphasis,93.14520833333333,2.0
+Murang'a,2018,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2018,short_rains,Sorghum,soil_emphasis,71.51833333333333,6.0
+Murang'a,2018,short_rains,Pearl millet,soil_emphasis,83.64547676282052,5.0
+Murang'a,2018,short_rains,Cowpea,soil_emphasis,91.18994551282051,4.0
+Murang'a,2018,short_rains,Irish potato,soil_emphasis,92.36427083333334,3.0
+Machakos,2019,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2019,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2019,long_rains,Sorghum,soil_emphasis,75.0,6.0
+Machakos,2019,long_rains,Pearl millet,soil_emphasis,95.08871610576922,5.0
+Machakos,2019,long_rains,Cowpea,soil_emphasis,97.23875,3.0
+Machakos,2019,long_rains,Irish potato,soil_emphasis,95.67069646739131,4.0
+Machakos,2019,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2019,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2019,short_rains,Sorghum,soil_emphasis,73.91875,6.0
+Machakos,2019,short_rains,Pearl millet,soil_emphasis,93.29833149038461,5.0
+Machakos,2019,short_rains,Cowpea,soil_emphasis,94.91125,4.0
+Machakos,2019,short_rains,Irish potato,soil_emphasis,95.67069646739131,3.0
+Murang'a,2019,long_rains,Maize,soil_emphasis,91.21930416666666,4.0
+Murang'a,2019,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2019,long_rains,Sorghum,soil_emphasis,73.03208333333333,6.0
+Murang'a,2019,long_rains,Pearl millet,soil_emphasis,83.83124094551282,5.0
+Murang'a,2019,long_rains,Cowpea,soil_emphasis,92.8647560897436,2.0
+Murang'a,2019,long_rains,Irish potato,soil_emphasis,91.40131875,3.0
+Murang'a,2019,short_rains,Maize,soil_emphasis,91.21930416666666,3.0
+Murang'a,2019,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2019,short_rains,Sorghum,soil_emphasis,71.57375,6.0
+Murang'a,2019,short_rains,Pearl millet,soil_emphasis,82.260728125,5.0
+Murang'a,2019,short_rains,Cowpea,soil_emphasis,90.82308942307692,4.0
+Murang'a,2019,short_rains,Irish potato,soil_emphasis,91.40131875,2.0
+Machakos,2020,long_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2020,long_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2020,long_rains,Sorghum,soil_emphasis,74.52541666666667,6.0
+Machakos,2020,long_rains,Pearl millet,soil_emphasis,95.38644607371795,5.0
+Machakos,2020,long_rains,Cowpea,soil_emphasis,95.76058333333333,4.0
+Machakos,2020,long_rains,Irish potato,soil_emphasis,96.62721730072462,3.0
+Machakos,2020,short_rains,Maize,soil_emphasis,100.0,1.0
+Machakos,2020,short_rains,Common bean,soil_emphasis,100.0,1.0
+Machakos,2020,short_rains,Sorghum,soil_emphasis,74.56916666666667,6.0
+Machakos,2020,short_rains,Pearl millet,soil_emphasis,95.43356145833333,5.0
+Machakos,2020,short_rains,Cowpea,soil_emphasis,95.82183333333333,4.0
+Machakos,2020,short_rains,Irish potato,soil_emphasis,96.62721730072462,3.0
+Murang'a,2020,long_rains,Maize,soil_emphasis,97.0396875,2.0
+Murang'a,2020,long_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2020,long_rains,Sorghum,soil_emphasis,72.23583333333333,6.0
+Murang'a,2020,long_rains,Pearl millet,soil_emphasis,87.33902844551282,5.0
+Murang'a,2020,long_rains,Cowpea,soil_emphasis,92.55516666666666,4.0
+Murang'a,2020,long_rains,Irish potato,soil_emphasis,94.31151041666666,3.0
+Murang'a,2020,short_rains,Maize,soil_emphasis,97.0396875,2.0
+Murang'a,2020,short_rains,Common bean,soil_emphasis,100.0,1.0
+Murang'a,2020,short_rains,Sorghum,soil_emphasis,71.61166666666666,6.0
+Murang'a,2020,short_rains,Pearl millet,soil_emphasis,86.66684895833333,5.0
+Murang'a,2020,short_rains,Cowpea,soil_emphasis,91.68133333333333,4.0
+Murang'a,2020,short_rains,Irish potato,soil_emphasis,94.31151041666666,3.0
+Machakos,2012,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2012,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2012,long_rains,Sorghum,equal_weights,66.66666666666666,6.0
+Machakos,2012,long_rains,Pearl millet,equal_weights,95.91418803418802,4.0
+Machakos,2012,long_rains,Cowpea,equal_weights,94.78844444444442,5.0
+Machakos,2012,long_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Machakos,2012,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2012,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2012,short_rains,Sorghum,equal_weights,65.37666666666667,6.0
+Machakos,2012,short_rains,Pearl millet,equal_weights,94.86717948717947,4.0
+Machakos,2012,short_rains,Cowpea,equal_weights,93.42733333333332,5.0
+Machakos,2012,short_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Murang'a,2012,long_rains,Maize,equal_weights,98.92186666666666,2.0
+Murang'a,2012,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2012,long_rains,Sorghum,equal_weights,62.66999999999999,6.0
+Murang'a,2012,long_rains,Pearl millet,equal_weights,84.93537435897434,5.0
+Murang'a,2012,long_rains,Cowpea,equal_weights,89.63799999999999,4.0
+Murang'a,2012,long_rains,Irish potato,equal_weights,93.84982222222222,3.0
+Murang'a,2012,short_rains,Maize,equal_weights,98.54769999999999,2.0
+Murang'a,2012,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2012,short_rains,Sorghum,equal_weights,61.64333333333333,6.0
+Murang'a,2012,short_rains,Pearl millet,equal_weights,83.82973333333334,5.0
+Murang'a,2012,short_rains,Cowpea,equal_weights,88.20066666666665,4.0
+Murang'a,2012,short_rains,Irish potato,equal_weights,93.84982222222222,3.0
+Machakos,2013,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2013,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2013,long_rains,Sorghum,equal_weights,65.72277777777778,6.0
+Machakos,2013,long_rains,Pearl millet,equal_weights,93.81347286324785,5.0
+Machakos,2013,long_rains,Cowpea,equal_weights,93.91188888888888,4.0
+Machakos,2013,long_rains,Irish potato,equal_weights,96.63986014492752,3.0
+Machakos,2013,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2013,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2013,short_rains,Sorghum,equal_weights,65.31833333333333,6.0
+Machakos,2013,short_rains,Pearl millet,equal_weights,93.3779173076923,4.0
+Machakos,2013,short_rains,Cowpea,equal_weights,93.34566666666666,5.0
+Machakos,2013,short_rains,Irish potato,equal_weights,96.63986014492752,3.0
+Murang'a,2013,long_rains,Maize,equal_weights,97.20686666666666,2.0
+Murang'a,2013,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2013,long_rains,Sorghum,equal_weights,62.32388888888888,6.0
+Murang'a,2013,long_rains,Pearl millet,equal_weights,83.27638931623932,5.0
+Murang'a,2013,long_rains,Cowpea,equal_weights,89.15344444444443,4.0
+Murang'a,2013,long_rains,Irish potato,equal_weights,92.99232222222221,3.0
+Murang'a,2013,short_rains,Maize,equal_weights,96.81908888888888,2.0
+Murang'a,2013,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2013,short_rains,Sorghum,equal_weights,61.63555555555555,6.0
+Murang'a,2013,short_rains,Pearl millet,equal_weights,82.53510726495726,5.0
+Murang'a,2013,short_rains,Cowpea,equal_weights,88.18977777777776,4.0
+Murang'a,2013,short_rains,Irish potato,equal_weights,92.99232222222221,3.0
+Machakos,2014,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2014,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2014,long_rains,Sorghum,equal_weights,84.07496666666665,6.0
+Machakos,2014,long_rains,Pearl millet,equal_weights,95.11846153846153,4.0
+Machakos,2014,long_rains,Cowpea,equal_weights,93.75399999999999,5.0
+Machakos,2014,long_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Machakos,2014,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2014,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2014,short_rains,Sorghum,equal_weights,84.0594111111111,6.0
+Machakos,2014,short_rains,Pearl millet,equal_weights,95.10170940170939,4.0
+Machakos,2014,short_rains,Cowpea,equal_weights,93.7322222222222,5.0
+Machakos,2014,short_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Murang'a,2014,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Murang'a,2014,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2014,long_rains,Sorghum,equal_weights,62.22277777777777,6.0
+Murang'a,2014,long_rains,Pearl millet,equal_weights,88.04606292735042,5.0
+Murang'a,2014,long_rains,Cowpea,equal_weights,89.01188888888888,4.0
+Murang'a,2014,long_rains,Irish potato,equal_weights,96.24469722222221,3.0
+Murang'a,2014,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Murang'a,2014,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2014,short_rains,Sorghum,equal_weights,61.868888888888875,6.0
+Murang'a,2014,short_rains,Pearl millet,equal_weights,87.6649518162393,5.0
+Murang'a,2014,short_rains,Cowpea,equal_weights,88.51644444444443,4.0
+Murang'a,2014,short_rains,Irish potato,equal_weights,96.24469722222221,3.0
+Machakos,2015,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2015,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2015,long_rains,Sorghum,equal_weights,66.21277777777777,6.0
+Machakos,2015,long_rains,Pearl millet,equal_weights,95.76760683760682,4.0
+Machakos,2015,long_rains,Cowpea,equal_weights,94.59788888888887,5.0
+Machakos,2015,long_rains,Irish potato,equal_weights,97.74440181159419,3.0
+Machakos,2015,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2015,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2015,short_rains,Sorghum,equal_weights,65.9911111111111,6.0
+Machakos,2015,short_rains,Pearl millet,equal_weights,95.52888888888887,4.0
+Machakos,2015,short_rains,Cowpea,equal_weights,94.28755555555554,5.0
+Machakos,2015,short_rains,Irish potato,equal_weights,97.74440181159419,3.0
+Murang'a,2015,long_rains,Maize,equal_weights,97.07810555555555,2.0
+Murang'a,2015,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2015,long_rains,Sorghum,equal_weights,62.68166666666666,6.0
+Murang'a,2015,long_rains,Pearl millet,equal_weights,83.56511762820512,5.0
+Murang'a,2015,long_rains,Cowpea,equal_weights,89.65433333333333,4.0
+Murang'a,2015,long_rains,Irish potato,equal_weights,92.92794166666665,3.0
+Murang'a,2015,short_rains,Maize,equal_weights,97.07810555555555,2.0
+Murang'a,2015,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2015,short_rains,Sorghum,equal_weights,62.40166666666666,6.0
+Murang'a,2015,short_rains,Pearl millet,equal_weights,83.26357916666666,5.0
+Murang'a,2015,short_rains,Cowpea,equal_weights,89.26233333333332,4.0
+Murang'a,2015,short_rains,Irish potato,equal_weights,92.92794166666665,3.0
+Machakos,2016,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2016,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2016,long_rains,Sorghum,equal_weights,66.66666666666666,6.0
+Machakos,2016,long_rains,Pearl millet,equal_weights,96.08170940170939,4.0
+Machakos,2016,long_rains,Cowpea,equal_weights,95.0062222222222,5.0
+Machakos,2016,long_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Machakos,2016,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2016,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2016,short_rains,Sorghum,equal_weights,65.55166666666666,6.0
+Machakos,2016,short_rains,Pearl millet,equal_weights,95.05564102564101,4.0
+Machakos,2016,short_rains,Cowpea,equal_weights,93.67233333333331,5.0
+Machakos,2016,short_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Murang'a,2016,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Murang'a,2016,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2016,long_rains,Sorghum,equal_weights,63.16777777777777,6.0
+Murang'a,2016,long_rains,Pearl millet,equal_weights,90.24016356837606,5.0
+Murang'a,2016,long_rains,Cowpea,equal_weights,90.33488888888887,4.0
+Murang'a,2016,long_rains,Irish potato,equal_weights,97.02896944444444,3.0
+Murang'a,2016,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Murang'a,2016,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2016,short_rains,Sorghum,equal_weights,61.868888888888875,6.0
+Murang'a,2016,short_rains,Pearl millet,equal_weights,88.84136014957264,4.0
+Murang'a,2016,short_rains,Cowpea,equal_weights,88.51644444444443,5.0
+Murang'a,2016,short_rains,Irish potato,equal_weights,97.02896944444444,3.0
+Machakos,2017,long_rains,Maize,equal_weights,96.78219999999999,4.0
+Machakos,2017,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2017,long_rains,Sorghum,equal_weights,99.99999999999999,1.0
+Machakos,2017,long_rains,Pearl millet,equal_weights,96.24085470085468,5.0
+Machakos,2017,long_rains,Cowpea,equal_weights,95.21311111111109,6.0
+Machakos,2017,long_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Machakos,2017,short_rains,Maize,equal_weights,96.78219999999999,4.0
+Machakos,2017,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2017,short_rains,Sorghum,equal_weights,99.09111111111109,2.0
+Machakos,2017,short_rains,Pearl millet,equal_weights,95.27760683760683,5.0
+Machakos,2017,short_rains,Cowpea,equal_weights,93.96088888888887,6.0
+Machakos,2017,short_rains,Irish potato,equal_weights,99.06304347826085,3.0
+Murang'a,2017,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Murang'a,2017,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2017,long_rains,Sorghum,equal_weights,63.226111111111095,6.0
+Murang'a,2017,long_rains,Pearl millet,equal_weights,92.55119658119656,4.0
+Murang'a,2017,long_rains,Cowpea,equal_weights,90.41655555555553,5.0
+Murang'a,2017,long_rains,Irish potato,equal_weights,98.47256388888889,3.0
+Murang'a,2017,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Murang'a,2017,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2017,short_rains,Sorghum,equal_weights,62.16833333333333,6.0
+Murang'a,2017,short_rains,Pearl millet,equal_weights,91.41205128205127,4.0
+Murang'a,2017,short_rains,Cowpea,equal_weights,88.93566666666666,5.0
+Murang'a,2017,short_rains,Irish potato,equal_weights,98.47256388888889,3.0
+Machakos,2018,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2018,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2018,long_rains,Sorghum,equal_weights,65.085,6.0
+Machakos,2018,long_rains,Pearl millet,equal_weights,91.21175608974357,5.0
+Machakos,2018,long_rains,Cowpea,equal_weights,93.01899999999999,4.0
+Machakos,2018,long_rains,Irish potato,equal_weights,95.36327403381641,3.0
+Machakos,2018,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2018,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2018,short_rains,Sorghum,equal_weights,65.52833333333332,6.0
+Machakos,2018,short_rains,Pearl millet,equal_weights,91.68919198717947,5.0
+Machakos,2018,short_rains,Cowpea,equal_weights,93.63966666666666,4.0
+Machakos,2018,short_rains,Irish potato,equal_weights,95.36327403381641,3.0
+Murang'a,2018,long_rains,Maize,equal_weights,90.86027777777777,2.0
+Murang'a,2018,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2018,long_rains,Sorghum,equal_weights,62.020555555555546,6.0
+Murang'a,2018,long_rains,Pearl millet,equal_weights,78.18978098290597,5.0
+Murang'a,2018,long_rains,Cowpea,equal_weights,88.24781623931624,4.0
+Murang'a,2018,long_rains,Irish potato,equal_weights,89.81902777777776,3.0
+Murang'a,2018,short_rains,Maize,equal_weights,90.86027777777777,2.0
+Murang'a,2018,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2018,short_rains,Sorghum,equal_weights,62.02444444444444,6.0
+Murang'a,2018,short_rains,Pearl millet,equal_weights,78.19396901709402,5.0
+Murang'a,2018,short_rains,Cowpea,equal_weights,88.25326068376069,4.0
+Murang'a,2018,short_rains,Irish potato,equal_weights,89.81902777777776,3.0
+Machakos,2019,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2019,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2019,long_rains,Sorghum,equal_weights,66.66666666666666,6.0
+Machakos,2019,long_rains,Pearl millet,equal_weights,93.45162147435896,5.0
+Machakos,2019,long_rains,Cowpea,equal_weights,96.31833333333333,3.0
+Machakos,2019,long_rains,Irish potato,equal_weights,95.16455181159418,4.0
+Machakos,2019,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2019,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2019,short_rains,Sorghum,equal_weights,65.225,6.0
+Machakos,2019,short_rains,Pearl millet,equal_weights,91.06444198717948,5.0
+Machakos,2019,short_rains,Cowpea,equal_weights,93.21499999999999,4.0
+Machakos,2019,short_rains,Irish potato,equal_weights,95.16455181159418,3.0
+Murang'a,2019,long_rains,Maize,equal_weights,88.29240555555555,4.0
+Murang'a,2019,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2019,long_rains,Sorghum,equal_weights,64.04277777777776,6.0
+Murang'a,2019,long_rains,Pearl millet,equal_weights,78.44165459401708,5.0
+Murang'a,2019,long_rains,Cowpea,equal_weights,90.48634145299144,2.0
+Murang'a,2019,long_rains,Irish potato,equal_weights,88.53509166666666,3.0
+Murang'a,2019,short_rains,Maize,equal_weights,88.29240555555555,3.0
+Murang'a,2019,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2019,short_rains,Sorghum,equal_weights,62.09833333333333,6.0
+Murang'a,2019,short_rains,Pearl millet,equal_weights,76.34763749999999,5.0
+Murang'a,2019,short_rains,Cowpea,equal_weights,87.76411923076923,4.0
+Murang'a,2019,short_rains,Irish potato,equal_weights,88.53509166666666,2.0
+Machakos,2020,long_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2020,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2020,long_rains,Sorghum,equal_weights,66.03388888888888,6.0
+Machakos,2020,long_rains,Pearl millet,equal_weights,93.84859476495726,5.0
+Machakos,2020,long_rains,Cowpea,equal_weights,94.34744444444443,4.0
+Machakos,2020,long_rains,Irish potato,equal_weights,96.43991292270529,3.0
+Machakos,2020,short_rains,Maize,equal_weights,99.99999999999999,1.0
+Machakos,2020,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Machakos,2020,short_rains,Sorghum,equal_weights,66.09222222222222,6.0
+Machakos,2020,short_rains,Pearl millet,equal_weights,93.91141527777776,5.0
+Machakos,2020,short_rains,Cowpea,equal_weights,94.4291111111111,4.0
+Machakos,2020,short_rains,Irish potato,equal_weights,96.43991292270529,3.0
+Murang'a,2020,long_rains,Maize,equal_weights,96.05291666666665,2.0
+Murang'a,2020,long_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2020,long_rains,Sorghum,equal_weights,62.981111111111105,6.0
+Murang'a,2020,long_rains,Pearl millet,equal_weights,83.11870459401709,5.0
+Murang'a,2020,long_rains,Cowpea,equal_weights,90.07355555555554,4.0
+Murang'a,2020,long_rains,Irish potato,equal_weights,92.41534722222221,3.0
+Murang'a,2020,short_rains,Maize,equal_weights,96.05291666666665,2.0
+Murang'a,2020,short_rains,Common bean,equal_weights,99.99999999999999,1.0
+Murang'a,2020,short_rains,Sorghum,equal_weights,62.14888888888888,6.0
+Murang'a,2020,short_rains,Pearl millet,equal_weights,82.22246527777776,5.0
+Murang'a,2020,short_rains,Cowpea,equal_weights,88.90844444444443,4.0
+Murang'a,2020,short_rains,Irish potato,equal_weights,92.41534722222221,3.0
