@@ -1,192 +1,150 @@
-
 from pathlib import Path
-
 import pandas as pd
 
+from crop_suitability_engine import TARGET_COUNTY, TARGET_CROP
 
-ROOT = Path(__file__).resolve().parents[1]
-
-INPUT_FILE = (
-    ROOT
-    / "data"
-    / "processed"
-    / "crop_suitability_historical_screening.csv"
-)
-
+ROOT = Path(__file__).resolve().parent.parent
+INPUT_FILE = ROOT / "data" / "processed" / "crop_suitability_historical_screening.csv"
 OUTPUT_DIR = ROOT / "data" / "processed"
 
 DETAIL_OUTPUT = OUTPUT_DIR / "crop_suitability_sensitivity_details.csv"
 SUMMARY_OUTPUT = OUTPUT_DIR / "crop_suitability_sensitivity_summary.csv"
 
-# Alternative hypothetical weights for comparison.
-# These are scenarios, not scientifically validated weights.
+# Alternative hypothetical weighting scenarios across the 4 FAO/CCKP components
 SCENARIOS = {
     "baseline": {
-        "temperature": 0.40,
-        "annual_rainfall": 0.30,
-        "soil_ph": 0.30,
-    },
-    "temperature_emphasis": {
-        "temperature": 0.60,
-        "annual_rainfall": 0.20,
-        "soil_ph": 0.20,
+        "temperature_score": 0.30,
+        "seasonal_rainfall_score": 0.30,
+        "cdd_score": 0.20,
+        "soil_ph_score": 0.20,
     },
     "rainfall_emphasis": {
-        "temperature": 0.25,
-        "annual_rainfall": 0.50,
-        "soil_ph": 0.25,
+        "temperature_score": 0.20,
+        "seasonal_rainfall_score": 0.45,
+        "cdd_score": 0.20,
+        "soil_ph_score": 0.15,
     },
-    "soil_emphasis": {
-        "temperature": 0.25,
-        "annual_rainfall": 0.25,
-        "soil_ph": 0.50,
+    "dry_spell_emphasis": {
+        "temperature_score": 0.20,
+        "seasonal_rainfall_score": 0.25,
+        "cdd_score": 0.40,
+        "soil_ph_score": 0.15,
+    },
+    "temperature_emphasis": {
+        "temperature_score": 0.45,
+        "seasonal_rainfall_score": 0.25,
+        "cdd_score": 0.15,
+        "soil_ph_score": 0.15,
     },
     "equal_weights": {
-        "temperature": 1 / 3,
-        "annual_rainfall": 1 / 3,
-        "soil_ph": 1 / 3,
+        "temperature_score": 0.25,
+        "seasonal_rainfall_score": 0.25,
+        "cdd_score": 0.25,
+        "soil_ph_score": 0.25,
     },
 }
 
+SCORE_COLUMNS = [
+    "temperature_score",
+    "seasonal_rainfall_score",
+    "cdd_score",
+    "soil_ph_score",
+]
 
-def main():
+
+def run_sensitivity_analysis(
+    county: str = TARGET_COUNTY,
+    crop_name: str = TARGET_CROP,
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Test how Murang'a Maize suitability scores respond to alternative component weights."""
+    if not INPUT_FILE.exists():
+        raise FileNotFoundError(
+            f"Run validate_crop_suitability.py first to generate {INPUT_FILE}"
+        )
+
     data = pd.read_csv(INPUT_FILE)
-
-    required_columns = {
-        "county",
-        "year",
-        "season",
-        "crop",
-        "temperature_score",
-        "annual_rainfall_score",
-        "soil_ph_score",
-    }
-
+    required_columns = {"county", "year", "season", "crop"} | set(SCORE_COLUMNS)
     missing = required_columns - set(data.columns)
     if missing:
         raise ValueError(f"Input file is missing columns: {sorted(missing)}")
 
-    score_columns = [
-        "temperature_score",
-        "annual_rainfall_score",
-        "soil_ph_score",
-    ]
+    # Scope strictly to Murang'a County and Maize
+    data["county"] = data["county"].astype(str).str.strip()
+    data["crop"] = data["crop"].astype(str).str.strip()
+    data = data[
+        (data["county"].str.lower() == county.lower())
+        & (data["crop"].str.lower() == crop_name.lower())
+    ].copy()
 
-    for column in score_columns:
-        data[column] = pd.to_numeric(data[column], errors="coerce")
+    for col in SCORE_COLUMNS:
+        data[col] = pd.to_numeric(data[col], errors="coerce")
 
-    if data[score_columns].isna().any().any():
-        raise ValueError(
-            "Missing component scores found. Resolve them before sensitivity analysis."
-        )
+    if data[SCORE_COLUMNS].isna().any().any():
+        raise ValueError("Missing component scores found. Resolve them before sensitivity analysis.")
 
-    for column in score_columns:
-        if not data[column].between(0, 100).all():
-            raise ValueError(f"Invalid score outside 0–100 in {column}.")
+    for col in SCORE_COLUMNS:
+        if not data[col].between(0, 100).all():
+            raise ValueError(f"Invalid score outside 0–100 in {col}.")
 
-    group_columns = ["county", "year", "season"]
     detail_records = []
-
     for scenario_name, weights in SCENARIOS.items():
         if abs(sum(weights.values()) - 1.0) > 1e-9:
-            raise ValueError(
-                f"Weights for {scenario_name} do not sum to 1."
-            )
+            raise ValueError(f"Weights for {scenario_name} do not sum to 1.")
 
-        scenario_data = data.copy()
+        scenario_data = data[["county", "year", "season", "crop"]].copy()
         scenario_data["scenario"] = scenario_name
+        scenario_data["scenario_score"] = sum(
+            data[col] * weight for col, weight in weights.items()
+        ).round(2)
 
-        scenario_data["scenario_score"] = (
-            scenario_data["temperature_score"] * weights["temperature"]
-            + scenario_data["annual_rainfall_score"] * weights["annual_rainfall"]
-            + scenario_data["soil_ph_score"] * weights["soil_ph"]
-        )
-
-        scenario_data["scenario_rank"] = (
-            scenario_data.groupby(group_columns)["scenario_score"]
-            .rank(method="min", ascending=False)
-        )
-
-        detail_records.append(
-            scenario_data[
-                group_columns
-                + [
-                    "crop",
-                    "scenario",
-                    "scenario_score",
-                    "scenario_rank",
-                ]
-            ]
-        )
+        detail_records.append(scenario_data)
 
     details = pd.concat(detail_records, ignore_index=True)
 
-    # Save every score and ranking under every weighting scenario.
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-    details.to_csv(DETAIL_OUTPUT, index=False)
-
-    # Count how often each crop ranks first.
-    first_place = details.loc[details["scenario_rank"] == 1].copy()
-
-    top_counts = (
-        first_place.groupby(["scenario", "crop"])
-        .size()
-        .rename("first_place_count")
-        .reset_index()
-    )
-
-    # Summarize average scores and rankings for each crop and scenario.
     summary = (
         details.groupby(["scenario", "county", "season", "crop"])
         .agg(
+            years_assessed=("year", "nunique"),
             mean_score=("scenario_score", "mean"),
             min_score=("scenario_score", "min"),
             max_score=("scenario_score", "max"),
-            mean_rank=("scenario_rank", "mean"),
+            score_std=("scenario_score", "std"),
         )
+        .round(2)
         .reset_index()
     )
 
-    summary = summary.merge(
-        top_counts,
-        on=["scenario", "crop"],
-        how="left",
+    return details, summary
+
+
+def main():
+    details, summary = run_sensitivity_analysis(
+        county=TARGET_COUNTY,
+        crop_name=TARGET_CROP,
     )
 
-    summary["first_place_count"] = (
-        summary["first_place_count"].fillna(0).astype(int)
-    )
-
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    details.to_csv(DETAIL_OUTPUT, index=False)
     summary.to_csv(SUMMARY_OUTPUT, index=False)
 
-    print("Sensitivity analysis completed.")
-    print(f"Historical records: {len(data)}")
+    print("=" * 70)
+    print(f"WEIGHT SENSITIVITY ANALYSIS — {TARGET_COUNTY.upper()} ({TARGET_CROP.upper()})")
+    print("=" * 70)
+    print(f"Seasons evaluated:   {len(details) // len(SCENARIOS)} (2012–2020)")
     print(f"Weighting scenarios: {len(SCENARIOS)}")
-    print(f"Detailed output: {DETAIL_OUTPUT}")
-    print(f"Summary output: {SUMMARY_OUTPUT}")
+    print(f"Detailed output:     {DETAIL_OUTPUT}")
+    print(f"Summary output:      {SUMMARY_OUTPUT}\n")
 
-    print("\nFirst-place counts across all county-year-season groups:")
-    print(
-        top_counts.pivot(
-            index="crop",
-            columns="scenario",
-            values="first_place_count",
-        ).fillna(0).astype(int).to_string()
+    print("Mean Suitability Score Across Weighting Scenarios:")
+    pivot = summary.pivot(
+        index="scenario",
+        columns="season",
+        values="mean_score",
     )
+    print(pivot.to_string())
 
-    print("\nMean crop rankings by scenario and county:")
-    print(
-        summary.groupby(["scenario", "county", "crop"])["mean_rank"]
-        .mean()
-        .round(2)
-        .to_string()
-    )
-
-    print(
-        "\nInterpretation: rankings that remain high across scenarios are "
-        "less sensitive to these chosen weights. This is not proof of "
-        "real-world crop performance or predictive accuracy."
-    )
+    print("\nFull Scenario Summary:")
+    print(summary.to_string(index=False))
 
 
 if __name__ == "__main__":

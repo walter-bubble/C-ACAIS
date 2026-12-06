@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>C-ACAIS | Murang’a Maize Planting Decision Support</title>
+  <style>
+    :root {
+      --green-dark: #1b5e20;
+      --green-mid: #2e7d32;
+      --green-light: #e8f5e9;
+      --amber-dark: #e65100;
+      --amber-light: #fff3e0;
+      --red-dark: #b71c1c;
+      --red-light: #ffebee;
+      --bg: #f4f6f4;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+      --border: #d9e2ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    header {
+      background: var(--green-dark);
+      color: #fff;
+      padding: 1rem 1.25rem;
+    }
+    header h1 { margin: 0; font-size: 1.25rem; }
+    header p { margin: 0.25rem 0 0; font-size: 0.88rem; opacity: 0.92; }
+    .container {
+      max-width: 960px;
+      margin: 1rem auto 2.5rem;
+      padding: 0 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.15rem;
+      margin-bottom: 1rem;
+    }
+    .card h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1.05rem;
+      color: var(--green-dark);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem;
+    }
+    label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    input, select {
+      width: 100%;
+      padding: 0.5rem 0.6rem;
+      border: 1px solid #bcccdc;
+      border-radius: 5px;
+      font-size: 0.95rem;
+    }
+    .hint {
+      font-size: 0.76rem;
+      color: var(--muted);
+      margin-top: 0.2rem;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+    button {
+      background: var(--green-mid);
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      padding: 0.65rem 1.1rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover { background: var(--green-dark); }
+    button.secondary {
+      background: #e4e7eb;
+      color: var(--text);
+    }
+    button.secondary:hover { background: #cbd2d9; }
+    .banner {
+      padding: 0.95rem 1rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+      border-left: 5px solid var(--green-mid);
+      background: var(--green-light);
+    }
+    .banner.wait {
+      border-left-color: var(--amber-dark);
+      background: var(--amber-light);
+    }
+    .banner.defer {
+      border-left-color: var(--red-dark);
+      background: var(--red-light);
+    }
+    .banner h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(0,0,0,0.08);
+    }
+    .compare-box {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.85rem;
+      background: #fafcfb;
+    }
+    .compare-box.winner {
+      border: 2px solid var(--green-mid);
+      background: #f3faf4;
+    }
+    .score-big {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--green-dark);
+      margin: 0.25rem 0;
+    }
+    .metric-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.5rem 0 0;
+      font-size: 0.86rem;
+    }
+    .metric-list li {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.22rem 0;
+      border-bottom: 1px dashed var(--border);
+    }
+    .warning-list {
+      margin: 0.5rem 0 0;
+      padding-left: 1.2rem;
+      color: var(--red-dark);
+      font-size: 0.88rem;
+    }
+    .uncertainty {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: #f8fafc;
+      padding: 0.65rem;
+      border-radius: 5px;
+      margin-top: 0.75rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.45rem 0.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+    th { background: #f0f4f8; }
+    #errorBox {
+      display: none;
+      background: var(--red-light);
+      color: var(--red-dark);
+      padding: 0.65rem;
+      border-radius: 5px;
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>C-ACAIS: Climate-Informed Maize Planting Decision Support</h1>
+    <p>Murang’a County, Kenya • Hybrid Random Forest &amp; Multi-Criteria Expected Utility Model</p>
+  </header>
+
+  <div class="container">
+    <!-- Input Form -->
+    <div class="card">
+      <h2>1. Enter Candidate Sowing Date &amp; Local Weather Observations</h2>
+      <form id="evalForm">
+        <div class="grid-2">
+          <div>
+            <label for="candidate_date">Candidate Planting Date</label>
+            <input type="date" id="candidate_date" value="{{ default_date }}" required />
+            <div class="hint" id="climHint">Select date to load Murang’a climatology</div>
+          </div>
+          <div>
+            <label for="delay_days">Alternative Wait Window (Days)</label>
+            <select id="delay_days">
+              <option value="7">Wait 7 Days (1 Week)</option>
+              <option value="10" selected>Wait 10 Days (1 Dekad)</option>
+              <option value="14">Wait 14 Days (2 Weeks)</option>
+            </select>
+            <div class="hint">Compares sowing today vs. waiting</div>
+          </div>
+          <div>
+            <label for="observed_7d_rain_mm">Past 7-Day Observed Rainfall (mm)</label>
+            <input type="number" id="observed_7d_rain_mm" step="0.1" min="0" value="18.0" required />
+            <div class="hint">FAO germination onset requires ~20–25 mm</div>
+          </div>
+          <div>
+            <label for="forecast_14d_rain_mm">Next 14-Day Forecast Rainfall (mm)</label>
+            <input type="number" id="forecast_14d_rain_mm" step="0.1" min="0" value="35.0" required />
+            <div class="hint">From KMD county/weekly weather outlook</div>
+          </div>
+          <div>
+            <label for="forecast_dry_spell_days">Expected Consecutive Dry Days (CDD)</label>
+            <input type="number" id="forecast_dry_spell_days" step="1" min="0" max="30" value="6" required />
+            <div class="hint">Longest dry spell expected in next 2 weeks</div>
+          </div>
+          <div>
+            <label for="risk_tolerance">Farmer Risk Preference</label>
+            <select id="risk_tolerance">
+              <option value="conservative">Conservative (Prioritize Dry-Spell Safety)</option>
+              <option value="balanced" selected>Balanced (Standard Expected Utility)</option>
+              <option value="aggressive">Aggressive (Maximize Growing Season Length)</option>
+            </select>
+            <div class="hint">Adjusts multi-criteria utility weights</div>
+          </div>
+          <div>
+            <label for="temperature_c">Mean Air Temperature (°C, Optional)</label>
+            <input type="number" id="temperature_c" step="0.1" placeholder="Auto: Murang’a monthly mean" />
+          </div>
+          <div>
+            <label for="humidity_pct">Relative Humidity (%, Optional)</label>
+            <input type="number" id="humidity_pct" step="0.1" min="0" max="100" placeholder="Auto: Murang’a monthly mean" />
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit">Compare Plant Now vs. Wait</button>
+          <button type="button" class="secondary" onclick="loadPreset('good_onset')">Preset: Good March Onset</button>
+          <button type="button" class="secondary" onclick="loadPreset('false_onset')">Preset: False Rain Onset</button>
+        </div>
+        <div id="errorBox"></div>
+      </form>
+    </div>
+
+    <!-- Comparative Results Section -->
+    <div class="card" id="resultCard" style="display:none;">
+      <h2>2. Comparative Planting-Date Recommendation</h2>
+      <div id="decisionBanner" class="banner">
+        <h3 id="recHeadline">—</h3>
+        <div>
+          Season: <strong id="recSeason">—</strong> &nbsp;|&nbsp;
+          Confidence: <span class="badge" id="recConfidence">—</span> &nbsp;|&nbsp;
+          RF Seasonal Suitability: <strong id="recRfProb">—</strong>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="compare-box" id="boxNow">
+          <strong>Option A: Plant Immediately (<span id="dateNowLabel">—</span>)</strong>
+          <div class="score-big"><span id="euNow">—</span> <small style="font-size:0.85rem;">/ 100 EU</small></div>
+          <ul class="metric-list">
+            <li><span>Germination Moisture Adequacy</span><strong id="mNow">—</strong></li>
+            <li><span>Early Dry-Spell Safety</span><strong id="dNow">—</strong></li>
+            <li><span>Growing-Season Length Adequacy</span><strong id="sNow">—</strong></li>
+            <li><span>Est. Cycle Rainfall (Murang’a)</span><strong id="rNow">—</strong></li>
+          </ul>
+        </div>
+
+        <div class="compare-box" id="boxWait">
+          <strong>Option B: Wait <span id="delayDaysLabel">—</span> Days (<span id="dateWaitLabel">—</span>)</strong>
+          <div class="score-big"><span id="euWait">—</span> <small style="font-size:0.85rem;">/ 100 EU</small></div>
+          <ul class="metric-list">
+            <li><span>Germination Moisture Adequacy</span><strong id="mWait">—</strong></li>
+            <li><span>Early Dry-Spell Safety</span><strong id="dWait">—</strong></li>
+            <li><span>Growing-Season Length Adequacy</span><strong id="sWait">—</strong></li>
+            <li><span>Est. Cycle Rainfall (Murang’a)</span><strong id="rWait">—</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div id="warningsSection" style="display:none; margin-top:0.85rem;">
+              <div class="uncertainty" id="uncertaintyText"></div>
+    </div>
+
+    <div class="card">
+      <h2>3. Recent Murang’a Planting Simulations (SQLite Audit Log)</h2>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Season</th>
+              <th>7d / 14d Rain</th>
+              <th>CDD</th>
+              <th>EU Now</th>
+              <th>EU Wait</th>
+              <th>Recommendation</th>
+            </tr>
+          </thead>
+          <tbody id="historyBody">
+            {% for sim in recent_simulations %}
+            <tr>
+              <td>{{ sim.candidate_date }}</td>
+              <td>{{ sim.season }}</td>
+              <td>{{ sim.observed_7d_rain_mm }} / {{ sim.forecast_14d_rain_mm }} mm</td>
+              <td>{{ sim.forecast_dry_spell_days }} d</td>
+              <td>{{ sim.eu_plant_now }}</td>
+              <td>{{ sim.eu_wait }}</td>
+              <td><strong>{{ sim.recommendation }}</strong></td>
+            </tr>
+            {% else %}
+            <tr>
+              <td colspan="7" style="color:var(--muted);">No simulations logged yet. Run a comparison above.</td>
+            </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    async function fetchClimatology(dateStr) {
+      if (!dateStr) return;
+      const month = parseInt(dateStr.slice(5, 7), 10);
+      if (!month) return;
+      try {
+        const res = await fetch("/api/climatology/" + month);
+        if (!res.ok) return;
+        const c = await res.json();
+        document.getElementById("climHint").textContent =
+          "Murang’a historical mean: " + c.mean_pr_mm + " mm/mo, CDD " + c.mean_cdd_days + "d, " + c.mean_tas_c + "°C, Soil pH " + c.mean_soil_ph;
+      } catch (e) {}
+    }
+
+    function loadPreset(type) {
+      if (type === "good_onset") {
+        document.getElementById("candidate_date").value = "2026-03-20";
+        document.getElementById("observed_7d_rain_mm").value = "34.0";
+        document.getElementById("forecast_14d_rain_mm").value = "65.0";
+        document.getElementById("forecast_dry_spell_days").value = "3";
+        document.getElementById("risk_tolerance").value = "balanced";
+      } else {
+        document.getElementById("candidate_date").value = "2026-03-10";
+        document.getElementById("observed_7d_rain_mm").value = "11.0";
+        document.getElementById("forecast_14d_rain_mm").value = "16.0";
+        document.getElementById("forecast_dry_spell_days").value = "11";
+        document.getElementById("risk_tolerance").value = "balanced";
+      }
+      fetchClimatology(document.getElementById("candidate_date").value);
+    }
+
+    async function refreshHistory() {
+      try {
+        const res = await fetch("/api/history");
+        const data = await res.json();
+        const tbody = document.getElementById("historyBody");
+        if (!data.simulations || data.simulations.length === 0) return;
+        tbody.innerHTML = data.simulations.map(function(s) {
+          return "<tr>" +
+            "<td>" + s.candidate_date + "</td>" +
+            "<td>" + s.season + "</td>" +
+            "<td>" + s.observed_7d_rain_mm + " / " + s.forecast_14d_rain_mm + " mm</td>" +
+            "<td>" + s.forecast_dry_spell_days + " d</td>" +
+            "<td>" + s.eu_plant_now + "</td>" +
+            "<td>" + s.eu_wait + "</td>" +
+            "<td><strong>" + s.recommendation + "</strong></td>" +
+          "</tr>";
+        }).join("");
+      } catch (e) {}
+    }
+
+    document.getElementById("candidate_date").addEventListener("change", function(e) {
+      fetchClimatology(e.target.value);
+    });
+
+    document.getElementById("evalForm").addEventListener("submit", async function(e) {
+      e.preventDefault();
+      const errBox = document.getElementById("errorBox");
+      errBox.style.display = "none";
+
+      const payload = {
+        candidate_date: document.getElementById("candidate_date").value,
+        delay_days: parseInt(document.getElementById("delay_days").value, 10),
+        observed_7d_rain_mm: parseFloat(document.getElementById("observed_7d_rain_mm").value),
+        forecast_14d_rain_mm: parseFloat(document.getElementById("forecast_14d_rain_mm").value),
+        forecast_dry_spell_days: parseFloat(document.getElementById("forecast_dry_spell_days").value),
+        risk_tolerance: document.getElementById("risk_tolerance").value,
+        temperature_c: document.getElementById("temperature_c").value,
+        humidity_pct: document.getElementById("humidity_pct").value
+      };
+
+      try {
+        const res = await fetch("/api/evaluate", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          errBox.textContent = data.error || "Unable to evaluate planting date.";
+          errBox.style.display = "block";
+          return;
+        }
+
+        const r = data.result;
+        document.getElementById("resultCard").style.display = "block";
+        document.getElementById("recHeadline").textContent = r.headline;
+        document.getElementById("recSeason").textContent = r.season_label;
+        document.getElementById("recConfidence").textContent = r.confidence_level;
+        document.getElementById("recRfProb").textContent = r.rf_favorable_probability_pct + "%";
+
+        const banner = document.getElementById("decisionBanner");
+        banner.className = "banner" + (r.recommendation === "WAIT" ? " wait" : r.recommendation === "DEFER_TO_NEXT_SEASON" ? " defer" : "");
+
+        document.getElementById("dateNowLabel").textContent = r.candidate_date;
+        document.getElementById("euNow").textContent = r.plant_now.expected_utility;
+        document.getElementById("mNow").textContent = r.plant_now.moisture_adequacy_pct + "%";
+        document.getElementById("dNow").textContent = r.plant_now.dry_spell_safety_pct + "%";
+        document.getElementById("sNow").textContent = r.plant_now.season_length_adequacy_pct + "%";
+        document.getElementById("rNow").textContent = r.plant_now.estimated_cycle_rain_mm + " mm";
+
+        document.getElementById("delayDaysLabel").textContent = r.delay_days;
+        document.getElementById("dateWaitLabel").textContent = r.delayed_date;
+        document.getElementById("euWait").textContent = r.wait_option.expected_utility;
+        document.getElementById("mWait").textContent = r.wait_option.moisture_adequacy_pct + "%";
+        document.getElementById("dWait").textContent = r.wait_option.dry_spell_safety_pct + "%";
+        document.getElementById("sWait").textContent = r.wait_option.season_length_adequacy_pct + "%";
+        document.getElementById("rWait").textContent = r.wait_option.estimated_cycle_rain_mm + " mm";
+
+        document.getElementById("boxNow").className = "compare-box" + (r.recommendation === "PLANT_NOW" ? " winner" : "");
+        document.getElementById("boxWait").className = "compare-box" + (r.recommendation === "WAIT" ? " winner" : "");
+
+        const warnSec = document.getElementById("warningsSection");
+        const warnList = document.getElementById("warningList");
+        if (r.guardrail_warnings && r.guardrail_warnings.length > 0) {
+          warnSec.style.display = "block";
+          warnList.innerHTML = r.guardrail_warnings.map(function(w) { return "<li>" + w + "</li>"; }).join("");
+        } else {
+          warnSec.style.display = "none";
+        }
+
+        document.getElementById("uncertaintyText").textContent = r.uncertainty_note;
+        refreshHistory();
+      } catch (err) {
+        errBox.textContent = "Server connection error. Ensure Flask is running.";
+        errBox.style.display = "block";
+      }
+    });
+
+    fetchClimatology(document.getElementById("candidate_date").value);
+  </script>
+</body>
+</html>
+

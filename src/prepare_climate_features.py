@@ -1,413 +1,157 @@
-import pandas as pd
 from pathlib import Path
-
+import pandas as pd
 
 # ============================================================
-# C-ACAIS CLIMATE FEATURE ENGINEERING
+# C-ACAIS CLIMATE FEATURE ENGINEERING (MURANG'A COUNTY ONLY)
 # ============================================================
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 PROCESSED_DIR = BASE_DIR / "data" / "processed"
-
 OUTPUT_FILE = PROCESSED_DIR / "climate_features_2012_2020.csv"
 
-
-# Years covered by the agricultural production dataset
 TARGET_YEARS = list(range(2012, 2021))
 
+TARGET_COUNTY = "Murang'a"
+TARGET_CODE = "KEN.13326"
 
-# Kenya agricultural rainfall seasons
-LONG_RAIN_MONTHS = [3, 4, 5]
-SHORT_RAIN_MONTHS = [10, 11, 12]
+SEASONS = {
+    "long_rains": list((3, 4, 5)),      # March - May (MAM)
+    "short_rains": list((10, 11, 12)),  # October - December (OND)
+}
+
+JOIN_KEYS = ["county", "code", "year"]
 
 
-def load_monthly(variable):
+def load_monthly(variable: str, processed_dir: Path = PROCESSED_DIR) -> pd.DataFrame:
+    """Load a monthly processed climate CSV filtered to Murang'a County and 2012-2020."""
+    file_path = processed_dir / f"climate_{variable}_monthly.csv"
+    if not file_path.exists():
+        raise FileNotFoundError(f"Missing climate file: {file_path}")
 
-    file = PROCESSED_DIR / f"climate_{variable}_monthly.csv"
-
-    if not file.exists():
-        raise FileNotFoundError(
-            f"Missing climate file: {file}"
-        )
-
-    df = pd.read_csv(file)
-
-    df = df[
-        df["year"].isin(TARGET_YEARS)
+    df = pd.read_csv(file_path)
+    df["county"] = df["county"].astype(str).str.strip()
+    return df[
+        (df["county"].str.lower() == TARGET_COUNTY.lower())
+        & (df["year"].isin(TARGET_YEARS))
     ].copy()
 
-    return df
 
-
-def add_annual_features(base, df, variable, aggregation):
-
+def add_annual_feature(
+    base: pd.DataFrame,
+    df: pd.DataFrame,
+    variable: str,
+    agg: str,
+    col_name: str | None = None,
+) -> pd.DataFrame:
+    """Aggregate a monthly climate variable annually and merge onto base."""
+    target_col = col_name or f"{variable}_annual"
     grouped = (
-        df.groupby(["county", "code", "year"])[variable]
-        .agg(aggregation)
+        df.groupby(JOIN_KEYS)[variable]
+        .agg(agg)
         .reset_index()
+        .rename(columns={variable: target_col})
     )
-
-    grouped = grouped.rename(
-        columns={
-            variable: f"{variable}_annual"
-        }
-    )
-
-    base = base.merge(
-        grouped,
-        on=["county", "code", "year"],
-        how="left"
-    )
-
-    return base
+    return base.merge(grouped, on=JOIN_KEYS, how="left")
 
 
-def add_seasonal_mean(base, df, variable, months, name):
-
-    seasonal = df[
-        df["month"].isin(months)
-    ]
-
+def add_seasonal_feature(
+    base: pd.DataFrame,
+    df: pd.DataFrame,
+    variable: str,
+    months: list[int],
+    agg: str,
+    col_name: str,
+) -> pd.DataFrame:
+    """Aggregate a monthly climate variable over specific season months and merge onto base."""
+    seasonal = df[df["month"].isin(months)]
     grouped = (
-        seasonal.groupby(["county", "code", "year"])[variable]
-        .mean()
+        seasonal.groupby(JOIN_KEYS)[variable]
+        .agg(agg)
         .reset_index()
+        .rename(columns={variable: col_name})
+    )
+    return base.merge(grouped, on=JOIN_KEYS, how="left")
+
+
+def build_climate_features(processed_dir: Path = PROCESSED_DIR) -> pd.DataFrame:
+    """Build the complete annual and seasonal agrometeorological feature table for Murang'a."""
+    features = pd.DataFrame(
+        [
+            {"county": TARGET_COUNTY, "code": TARGET_CODE, "year": year}
+            for year in TARGET_YEARS
+        ]
     )
 
-    grouped = grouped.rename(
-        columns={
-            variable: name
-        }
-    )
+    datasets = {
+        var: load_monthly(var, processed_dir)
+        for var in ["cdd", "cwd", "hurs", "pr", "rx1day", "rx5day", "tas", "tasmax", "tasmin"]
+    }
 
-    base = base.merge(
-        grouped,
-        on=["county", "code", "year"],
-        how="left"
-    )
+    # 1. Rainfall (annual sum + seasonal sums)
+    features = add_annual_feature(features, datasets["pr"], "pr", "sum")
+    features = add_seasonal_feature(features, datasets["pr"], "pr", SEASONS["long_rains"], "sum", "long_rains")
+    features = add_seasonal_feature(features, datasets["pr"], "pr", SEASONS["short_rains"], "sum", "short_rains")
 
-    return base
+    # 2. Temperature (annual means + seasonal means)
+    for temp_var in ["tas", "tasmax", "tasmin"]:
+        features = add_annual_feature(features, datasets[temp_var], temp_var, "mean")
 
+    for season_name, months in SEASONS.items():
+        features = add_seasonal_feature(
+            features, datasets["tas"], "tas", months, "mean", f"tas_{season_name}"
+        )
 
-def add_seasonal_sum(base, df, variable, months, name):
+    # 3. Relative Humidity (annual mean + seasonal means)
+    features = add_annual_feature(features, datasets["hurs"], "hurs", "mean")
+    for season_name, months in SEASONS.items():
+        features = add_seasonal_feature(
+            features, datasets["hurs"], "hurs", months, "mean", f"hurs_{season_name}"
+        )
 
-    seasonal = df[
-        df["month"].isin(months)
-    ]
+    # 4. Dry & Wet Spells (annual max + seasonal max for CDD and CWD)
+    for spell_var in ["cdd", "cwd"]:
+        features = add_annual_feature(features, datasets[spell_var], spell_var, "max")
+        for season_name, months in SEASONS.items():
+            features = add_seasonal_feature(
+                features, datasets[spell_var], spell_var, months, "max", f"{spell_var}_{season_name}"
+            )
 
-    grouped = (
-        seasonal.groupby(["county", "code", "year"])[variable]
-        .sum()
-        .reset_index()
-    )
+    # 5. Extreme & Multi-Day Rainfall Intensity (annual max + seasonal max)
+    for rx_var in ["rx1day", "rx5day"]:
+        features = add_annual_feature(features, datasets[rx_var], rx_var, "max")
+        for season_name, months in SEASONS.items():
+            features = add_seasonal_feature(
+                features, datasets[rx_var], rx_var, months, "max", f"{rx_var}_{season_name}"
+            )
 
-    grouped = grouped.rename(
-        columns={
-            variable: name
-        }
-    )
+    # 6. Warm Spell Duration Index (WSDI)
+    wsdi_file = processed_dir / "climate_wsdi_annual.csv"
+    if wsdi_file.exists():
+        wsdi = pd.read_csv(wsdi_file)
+        wsdi["county"] = wsdi["county"].astype(str).str.strip()
+        wsdi = wsdi[
+            (wsdi["county"].str.lower() == TARGET_COUNTY.lower())
+            & (wsdi["year"].isin(TARGET_YEARS))
+        ].copy()
+        features = features.merge(wsdi[JOIN_KEYS + ["wsdi"]], on=JOIN_KEYS, how="left")
 
-    base = base.merge(
-        grouped,
-        on=["county", "code", "year"],
-        how="left"
-    )
-
-    return base
-
-
-def add_seasonal_max(base, df, variable, months, name):
-
-    seasonal = df[
-        df["month"].isin(months)
-    ]
-
-    grouped = (
-        seasonal.groupby(["county", "code", "year"])[variable]
-        .max()
-        .reset_index()
-    )
-
-    grouped = grouped.rename(
-        columns={
-            variable: name
-        }
-    )
-
-    base = base.merge(
-        grouped,
-        on=["county", "code", "year"],
-        how="left"
-    )
-
-    return base
+    return features.sort_values(["year"]).reset_index(drop=True)
 
 
 def main():
-
     print("=" * 70)
-    print("C-ACAIS CLIMATE FEATURE ENGINEERING")
-    print("=" * 70)
-
-    # --------------------------------------------------------
-    # Create base county-year table
-    # --------------------------------------------------------
-
-    counties = [
-        ("Machakos", "KEN.13334"),
-        ("Murang'a", "KEN.13326")
-    ]
-
-    rows = []
-
-    for county, code in counties:
-
-        for year in TARGET_YEARS:
-
-            rows.append(
-                {
-                    "county": county,
-                    "code": code,
-                    "year": year
-                }
-            )
-
-    features = pd.DataFrame(rows)
-
-    print("\nBase table:")
-    print(features.shape)
-
-    # --------------------------------------------------------
-    # Load climate datasets
-    # --------------------------------------------------------
-
-    print("\nLoading climate datasets...")
-
-    cdd = load_monthly("cdd")
-    cwd = load_monthly("cwd")
-    hurs = load_monthly("hurs")
-    pr = load_monthly("pr")
-    rx1day = load_monthly("rx1day")
-    rx5day = load_monthly("rx5day")
-    tas = load_monthly("tas")
-    tasmax = load_monthly("tasmax")
-    tasmin = load_monthly("tasmin")
-
-    # --------------------------------------------------------
-    # Rainfall
-    # --------------------------------------------------------
-
-    print("Creating rainfall features...")
-
-    features = add_annual_features(
-        features,
-        pr,
-        "pr",
-        "sum"
-    )
-
-    features = add_seasonal_sum(
-        features,
-        pr,
-        "pr",
-        LONG_RAIN_MONTHS,
-        "long_rains"
-    )
-
-    features = add_seasonal_sum(
-        features,
-        pr,
-        "pr",
-        SHORT_RAIN_MONTHS,
-        "short_rains"
-    )
-
-    # --------------------------------------------------------
-    # Temperature
-    # --------------------------------------------------------
-
-    print("Creating temperature features...")
-
-    features = add_annual_features(
-        features,
-        tas,
-        "tas",
-        "mean"
-    )
-
-    features = add_annual_features(
-        features,
-        tasmax,
-        "tasmax",
-        "mean"
-    )
-
-    features = add_annual_features(
-        features,
-        tasmin,
-        "tasmin",
-        "mean"
-    )
-
-    features = add_seasonal_mean(
-        features,
-        tas,
-        "tas",
-        LONG_RAIN_MONTHS,
-        "tas_long_rains"
-    )
-
-    features = add_seasonal_mean(
-        features,
-        tas,
-        "tas",
-        SHORT_RAIN_MONTHS,
-        "tas_short_rains"
-    )
-
-    # --------------------------------------------------------
-    # Humidity
-    # --------------------------------------------------------
-
-    print("Creating humidity features...")
-
-    features = add_annual_features(
-        features,
-        hurs,
-        "hurs",
-        "mean"
-    )
-
-    features = add_seasonal_mean(
-        features,
-        hurs,
-        "hurs",
-        LONG_RAIN_MONTHS,
-        "hurs_long_rains"
-    )
-
-    features = add_seasonal_mean(
-        features,
-        hurs,
-        "hurs",
-        SHORT_RAIN_MONTHS,
-        "hurs_short_rains"
-    )
-
-    # --------------------------------------------------------
-    # Dry and wet spells
-    # --------------------------------------------------------
-
-    print("Creating dry/wet spell features...")
-
-    features = add_annual_features(
-        features,
-        cdd,
-        "cdd",
-        "max"
-    )
-
-    features = add_annual_features(
-        features,
-        cwd,
-        "cwd",
-        "max"
-    )
-
-    # --------------------------------------------------------
-    # Extreme rainfall
-    # --------------------------------------------------------
-
-    print("Creating extreme rainfall features...")
-
-    features = add_annual_features(
-        features,
-        rx1day,
-        "rx1day",
-        "max"
-    )
-
-    features = add_annual_features(
-        features,
-        rx5day,
-        "rx5day",
-        "max"
-    )
-
-    # --------------------------------------------------------
-    # WSDI
-    # --------------------------------------------------------
-
-    wsdi_file = PROCESSED_DIR / "climate_wsdi_annual.csv"
-
-    if wsdi_file.exists():
-
-        wsdi = pd.read_csv(wsdi_file)
-
-        wsdi = wsdi[
-            wsdi["year"].isin(TARGET_YEARS)
-        ].copy()
-
-        features = features.merge(
-            wsdi[
-                [
-                    "county",
-                    "code",
-                    "year",
-                    "wsdi"
-                ]
-            ],
-            on=[
-                "county",
-                "code",
-                "year"
-            ],
-            how="left"
-        )
-
-    # --------------------------------------------------------
-    # Sort
-    # --------------------------------------------------------
-
-    features = features.sort_values(
-        ["county", "year"]
-    ).reset_index(drop=True)
-
-    # --------------------------------------------------------
-    # Save
-    # --------------------------------------------------------
-
-    features.to_csv(
-        OUTPUT_FILE,
-        index=False
-    )
-
-    print("\n" + "=" * 70)
-    print("CLIMATE FEATURE ENGINEERING COMPLETE")
+    print("C-ACAIS CLIMATE FEATURE ENGINEERING — MURANG'A COUNTY (2012–2020)")
     print("=" * 70)
 
-    print("\nOutput:")
-    print(OUTPUT_FILE)
+    features = build_climate_features()
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    features.to_csv(OUTPUT_FILE, index=False)
 
-    print("\nShape:")
-    print(features.shape)
-
-    print("\nColumns:")
-    print(features.columns.tolist())
-
-    print("\nPreview:")
-    print(
-        features.head(10).to_string(
-            index=False
-        )
-    )
-
+    print(f"\nOutput saved to: {OUTPUT_FILE}")
+    print(f"Shape: {features.shape}")
+    print(f"Columns ({len(features.columns)}): {features.columns.tolist()}")
     print("\nMissing values:")
-    print(
-        features.isna()
-        .sum()
-        .to_string()
-    )
+    print(features.isna().sum().to_string())
 
 
 if __name__ == "__main__":

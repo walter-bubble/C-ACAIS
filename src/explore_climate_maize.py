@@ -1,278 +1,152 @@
-import pandas as pd
-import matplotlib.pyplot as plt
 from pathlib import Path
+import matplotlib
+matplotlib.use("Agg")  # Non-interactive backend so charts save cleanly without blocking
+import matplotlib.pyplot as plt
+import pandas as pd
+
+# Project root: c-acais-ai/
+BASE_DIR = Path(__file__).resolve().parent.parent
+PROCESSED_DIR = BASE_DIR / "data" / "processed"
+FIGURES_DIR = PROCESSED_DIR / "figures"
+
+DATA_FILE = PROCESSED_DIR / "climate_maize_2012_2020.csv"
+CORR_OUTPUT_FILE = PROCESSED_DIR / "yield_correlations_muranga.csv"
+
+TARGET_COUNTY = "Murang'a"
+
+NON_CLIMATE_COLS = {
+    "year",
+    "area_ha",
+    "production_mt",
+    "yield_mt_ha",
+    "yield_above_county_median",
+}
 
 
-# =========================
-# FILE
-# =========================
+def run_exploratory_analysis(
+    data_path: Path = DATA_FILE,
+    county: str = TARGET_COUNTY,
+    save_plots: bool = True,
+) -> tuple[pd.DataFrame, pd.Series]:
+    """Analyze Murang'a maize yield trends, climate correlations, and save Chapter 4 figures."""
+    if not data_path.exists():
+        raise FileNotFoundError(f"Missing merged dataset: {data_path}")
 
-DATA_FILE = Path(
-    "data/processed/climate_maize_2012_2020.csv"
-)
+    df = pd.read_csv(data_path)
+    df["county"] = df["county"].astype(str).str.strip()
+    df = df[df["county"].str.lower() == county.lower()].sort_values("year").reset_index(drop=True)
 
+    if df.empty:
+        raise ValueError(f"No records found for county='{county}' in {data_path}")
 
-# =========================
-# LOAD DATA
-# =========================
+    # Compute correlations between climate/soil features and maize yield
+    numeric_df = df.select_dtypes(include="number")
+    climate_cols = [c for c in numeric_df.columns if c not in NON_CLIMATE_COLS]
 
-df = pd.read_csv(DATA_FILE)
-
-print("\n========================================")
-print("DATASET OVERVIEW")
-print("========================================")
-
-print(f"Rows: {df.shape[0]}")
-print(f"Columns: {df.shape[1]}")
-
-print("\nColumns:")
-print(df.columns.tolist())
-
-
-# =========================
-# YIELD BY COUNTY
-# =========================
-
-print("\n========================================")
-print("MAIZE YIELD BY COUNTY AND YEAR")
-print("========================================")
-
-yield_table = df[
-    [
-        "county",
-        "year",
-        "yield_mt_ha"
-    ]
-].sort_values(
-    ["county", "year"]
-)
-
-print(
-    yield_table.to_string(index=False)
-)
-
-
-# =========================
-# AVERAGE YIELD BY COUNTY
-# =========================
-
-print("\n========================================")
-print("AVERAGE YIELD BY COUNTY")
-print("========================================")
-
-county_yield = (
-    df.groupby("county")["yield_mt_ha"]
-    .agg(["mean", "min", "max"])
-)
-
-print(county_yield)
-
-
-# =========================
-# CORRELATION WITH YIELD
-# =========================
-
-print("\n========================================")
-print("CORRELATION WITH MAIZE YIELD")
-print("========================================")
-
-numeric_df = df.select_dtypes(
-    include="number"
-)
-
-correlations = (
-    numeric_df.corr()["yield_mt_ha"]
-    .sort_values(
-        ascending=False
+    correlations = (
+        numeric_df[climate_cols + ["yield_mt_ha"]]
+        .corr()["yield_mt_ha"]
+        .drop("yield_mt_ha")
+        .dropna()
     )
-)
-
-print(correlations)
-
-
-# =========================
-# SAVE CORRELATIONS
-# =========================
-
-correlations.to_csv(
-    "data/processed/yield_correlations.csv"
-)
-
-
-# =========================
-# STRONGEST RELATIONSHIPS
-# =========================
-
-print("\n========================================")
-print("FEATURES MOST RELATED TO YIELD")
-print("========================================")
-
-print(
-    correlations[
-        correlations.index != "yield_mt_ha"
-    ]
-    .abs()
-    .sort_values(
-        ascending=False
-    )
-)
-
-
-# =========================
-# YIELD TREND
-# =========================
-
-plt.figure(figsize=(10, 6))
-
-for county in df["county"].unique():
-
-    county_data = df[
-        df["county"] == county
-    ]
-
-    plt.plot(
-        county_data["year"],
-        county_data["yield_mt_ha"],
-        marker="o",
-        label=county
+    correlations_ranked = correlations.reindex(
+        correlations.abs().sort_values(ascending=False).index
     )
 
-plt.title(
-    "Maize Yield by County and Year"
-)
+    if save_plots:
+        FIGURES_DIR.mkdir(parents=True, exist_ok=True)
+        _save_all_figures(df, FIGURES_DIR)
 
-plt.xlabel("Year")
-
-plt.ylabel(
-    "Yield (MT/HA)"
-)
-
-plt.legend()
-
-plt.grid(True)
-
-plt.tight_layout()
-
-plt.show()
+    return df, correlations_ranked
 
 
-# =========================
-# RAINFALL VS YIELD
-# =========================
+def _save_all_figures(df: pd.DataFrame, out_dir: Path) -> None:
+    """Generate and save clean, thesis-ready exploratory figures for Murang'a County."""
+    # 1. Maize Yield Trend (2012-2020)
+    fig, ax = plt.subplots(figsize=(9, 5))
+    ax.plot(df["year"], df["yield_mt_ha"], marker="o", linewidth=2, color="#1b5e20")
+    for _, row in df.iterrows():
+        ax.annotate(
+            f"{row['yield_mt_ha']:.2f}",
+            (row["year"], row["yield_mt_ha"]),
+            textcoords="offset points",
+            xytext=(0, 8),
+            ha="center",
+            fontsize=8,
+        )
+    ax.set_title("Murang'a County Maize Yield Trend (2012–2020)")
+    ax.set_xlabel("Year")
+    ax.set_ylabel("Maize Yield (MT/HA)")
+    ax.grid(True, linestyle="--", alpha=0.5)
+    fig.tight_layout()
+    fig.savefig(out_dir / "fig1_muranga_yield_trend.png", dpi=300)
+    plt.close(fig)
 
-plt.figure(figsize=(8, 6))
+    # 2. Annual Rainfall vs. Maize Yield
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.scatter(df["pr_annual"], df["yield_mt_ha"], color="#0277bd", s=65)
+    for _, row in df.iterrows():
+        ax.annotate(str(int(row["year"])), (row["pr_annual"], row["yield_mt_ha"]), xytext=(5, 4), textcoords="offset points", fontsize=8)
+    ax.set_title("Annual Rainfall vs. Maize Yield — Murang'a County")
+    ax.set_xlabel("Annual Rainfall (mm)")
+    ax.set_ylabel("Maize Yield (MT/HA)")
+    ax.grid(True, linestyle="--", alpha=0.5)
+    fig.tight_layout()
+    fig.savefig(out_dir / "fig2_annual_rainfall_vs_yield.png", dpi=300)
+    plt.close(fig)
 
-for county in df["county"].unique():
+    # 3. Seasonal Rainfall (Long Rains vs. Short Rains) vs. Maize Yield
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.scatter(df["long_rains"], df["yield_mt_ha"], color="#2e7d32", s=65, label="Long Rains (MAM)")
+    if "short_rains" in df.columns:
+        ax.scatter(df["short_rains"], df["yield_mt_ha"], color="#ef6c00", s=65, marker="s", label="Short Rains (OND)")
+    ax.set_title("Seasonal Rainfall vs. Maize Yield — Murang'a County")
+    ax.set_xlabel("Seasonal Rainfall Total (mm)")
+    ax.set_ylabel("Maize Yield (MT/HA)")
+    ax.legend()
+    ax.grid(True, linestyle="--", alpha=0.5)
+    fig.tight_layout()
+    fig.savefig(out_dir / "fig3_seasonal_rainfall_vs_yield.png", dpi=300)
+    plt.close(fig)
 
-    county_data = df[
-        df["county"] == county
-    ]
+    # 4. Consecutive Dry Days (CDD) vs. Maize Yield
+    fig, ax = plt.subplots(figsize=(8, 5))
+    ax.scatter(df["cdd_annual"], df["yield_mt_ha"], color="#c62828", s=65)
+    for _, row in df.iterrows():
+        ax.annotate(str(int(row["year"])), (row["cdd_annual"], row["yield_mt_ha"]), xytext=(5, 4), textcoords="offset points", fontsize=8)
+    ax.set_title("Maximum Consecutive Dry Days (CDD) vs. Maize Yield — Murang'a County")
+    ax.set_xlabel("Maximum Consecutive Dry Days (Days)")
+    ax.set_ylabel("Maize Yield (MT/HA)")
+    ax.grid(True, linestyle="--", alpha=0.5)
+    fig.tight_layout()
+    fig.savefig(out_dir / "fig4_cdd_vs_yield.png", dpi=300)
+    plt.close(fig)
 
-    plt.scatter(
-        county_data["pr_annual"],
-        county_data["yield_mt_ha"],
-        label=county
+
+def main():
+    df, correlations = run_exploratory_analysis()
+
+    CORR_OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    correlations.rename("pearson_r").to_csv(CORR_OUTPUT_FILE, header=True)
+
+    print("=" * 65)
+    print(f"EXPLORATORY CLIMATE–MAIZE ANALYSIS: {TARGET_COUNTY.upper()} COUNTY")
+    print("=" * 65)
+    print(f"Years analyzed: {len(df)} ({df['year'].min()}–{df['year'].max()})")
+    print(
+        f"Yield Summary (MT/HA): Mean={df['yield_mt_ha'].mean():.3f}, "
+        f"Min={df['yield_mt_ha'].min():.3f}, Max={df['yield_mt_ha'].max():.3f}"
     )
 
-plt.title(
-    "Annual Rainfall vs Maize Yield"
-)
+    print("\nMaize Yield by Year:")
+    print(df[["year", "area_ha", "production_mt", "yield_mt_ha"]].to_string(index=False))
 
-plt.xlabel(
-    "Annual Rainfall (mm)"
-)
+    print("\nClimate Feature Correlations with Maize Yield (Ranked by |r|):")
+    print(correlations.round(4).to_string())
 
-plt.ylabel(
-    "Yield (MT/HA)"
-)
-
-plt.legend()
-
-plt.grid(True)
-
-plt.tight_layout()
-
-plt.show()
+    print(f"\nSaved correlations to: {CORR_OUTPUT_FILE}")
+    print(f"Saved 4 figures to:    {FIGURES_DIR}")
 
 
-# =========================
-# LONG RAINS VS YIELD
-# =========================
-
-plt.figure(figsize=(8, 6))
-
-for county in df["county"].unique():
-
-    county_data = df[
-        df["county"] == county
-    ]
-
-    plt.scatter(
-        county_data["long_rains"],
-        county_data["yield_mt_ha"],
-        label=county
-    )
-
-plt.title(
-    "Long Rains vs Maize Yield"
-)
-
-plt.xlabel(
-    "Long Rains (mm)"
-)
-
-plt.ylabel(
-    "Yield (MT/HA)"
-)
-
-plt.legend()
-
-plt.grid(True)
-
-plt.tight_layout()
-
-plt.show()
-
-
-# =========================
-# DRY DAYS VS YIELD
-# =========================
-
-plt.figure(figsize=(8, 6))
-
-for county in df["county"].unique():
-
-    county_data = df[
-        df["county"] == county
-    ]
-
-    plt.scatter(
-        county_data["cdd_annual"],
-        county_data["yield_mt_ha"],
-        label=county
-    )
-
-plt.title(
-    "Consecutive Dry Days vs Maize Yield"
-)
-
-plt.xlabel(
-    "Maximum Consecutive Dry Days"
-)
-
-plt.ylabel(
-    "Yield (MT/HA)"
-)
-
-plt.legend()
-
-plt.grid(True)
-
-plt.tight_layout()
-
-plt.show()
-
-
-print("\n========================================")
-print("EXPLORATION COMPLETE")
-print("========================================")
+if __name__ == "__main__":
+    main()

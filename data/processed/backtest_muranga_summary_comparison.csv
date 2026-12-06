@@ -1,0 +1,3 @@
+Strategy,Seasons_Evaluated,Plant_Now_Count,Wait_Count,Decision_Hit_Rate_Pct,False_Onset_Dry_Spell_Exposure_Pct,Season_Truncation_Risk_Pct,Mean_Expected_Utility_Score
+Traditional Fixed Calendar (March / October),16,16,0,62.5,37.5,0.0,73.04
+Proposed Hybrid RF + Expected Utility DSS,16,8,8,87.5,0.0,6.2,87.44

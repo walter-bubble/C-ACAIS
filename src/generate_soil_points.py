@@ -1,208 +1,110 @@
-import requests
+from pathlib import Path
 import geopandas as gpd
 import pandas as pd
+import requests
 from shapely.geometry import Point
 
+# Project root: c-acais-ai/
+BASE_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = BASE_DIR / "data" / "raw"
 
-# ---------------------------------------------------------
-# 1. Download Kenya county boundaries
-# ---------------------------------------------------------
+BOUNDARY_FILE = RAW_DIR / "kenya_counties.geojson"
+OUTPUT_FILE = RAW_DIR / "soil_sampling_points.csv"
 
-print("Downloading Kenya county boundaries...")
+TARGET_COUNTY = "Murang'a"
+COUNTY_ALIASES = {"murang'a", "muranga"}
+POINTS_COUNT = 20
 
-boundary_url = (
+BOUNDARY_URL = (
     "https://github.com/wmgeolab/geoBoundaries/"
     "raw/main/releaseData/gbOpen/KEN/ADM1/"
     "geoBoundaries-KEN-ADM1.geojson"
 )
 
-response = requests.get(boundary_url, timeout=60)
-response.raise_for_status()
 
-with open("data/raw/kenya_counties.geojson", "wb") as file:
-    file.write(response.content)
+def load_kenya_boundaries(boundary_path: Path = BOUNDARY_FILE) -> gpd.GeoDataFrame:
+    """Download Kenya ADM1 county boundaries if not cached locally, then load via GeoPandas."""
+    if not boundary_path.exists():
+        print("Downloading Kenya county boundaries...")
+        boundary_path.parent.mkdir(parents=True, exist_ok=True)
+        response = requests.get(BOUNDARY_URL, timeout=60)
+        response.raise_for_status()
+        boundary_path.write_bytes(response.content)
+        print(f"County boundaries saved to: {boundary_path}")
 
-print("County boundaries downloaded.")
-
-
-# ---------------------------------------------------------
-# 2. Read the boundaries
-# ---------------------------------------------------------
-
-counties = gpd.read_file(
-    "data/raw/kenya_counties.geojson"
-)
-
-print()
-print("Available columns:")
-print(counties.columns.tolist())
+    return gpd.read_file(boundary_path)
 
 
-# ---------------------------------------------------------
-# 3. Find the county-name column
-# ---------------------------------------------------------
-
-name_columns = [
-    "shapeName",
-    "shapeName",
-    "NAME_1",
-    "NAME",
-    "name"
-]
-
-county_column = None
-
-for column in name_columns:
-    if column in counties.columns:
-        county_column = column
-        break
-
-if county_column is None:
-    raise ValueError(
-        "Could not automatically find the county name column."
-    )
-
-print()
-print("County name column:", county_column)
+def find_county_column(counties: gpd.GeoDataFrame) -> str:
+    """Detect the county name column in the GeoJSON attributes."""
+    for candidate in ["shapeName", "NAME_1", "NAME", "name"]:
+        if candidate in counties.columns:
+            return candidate
+    raise ValueError("Could not automatically find the county name column.")
 
 
-# ---------------------------------------------------------
-# 4. Select our two counties
-# ---------------------------------------------------------
+def generate_muranga_sampling_points(
+    points_per_county: int = POINTS_COUNT,
+) -> pd.DataFrame:
+    """Generate evenly distributed spatial soil sampling coordinates inside Murang'a County."""
+    counties = load_kenya_boundaries()
+    county_col = find_county_column(counties)
 
-target_counties = counties[
-    counties[county_column]
-    .astype(str)
-    .str.lower()
-    .isin(["murang'a", "muranga", "machakos"])
-].copy()
+    muranga = counties[
+        counties[county_col].astype(str).str.strip().str.lower().isin(COUNTY_ALIASES)
+    ].copy()
 
+    if len(muranga) != 1:
+        available = counties[county_col].sort_values().tolist()
+        raise ValueError(
+            f"Expected 1 boundary polygon for {TARGET_COUNTY}, found {len(muranga)}. "
+            f"Available counties: {available}"
+        )
 
-if len(target_counties) != 2:
-
-    print()
-    print("Could not find both counties automatically.")
-    print("Available counties:")
-
-    print(
-        counties[county_column]
-        .sort_values()
-        .tolist()
-    )
-
-    raise ValueError(
-        "Please check the county names in the boundary dataset."
-    )
-
-
-print()
-print("Selected counties:")
-print(target_counties[county_column].tolist())
-
-
-# ---------------------------------------------------------
-# 5. Convert to WGS84
-# ---------------------------------------------------------
-
-target_counties = target_counties.to_crs("EPSG:4326")
-
-
-# ---------------------------------------------------------
-# 6. Generate grid points
-# ---------------------------------------------------------
-
-sampling_points = []
-
-points_per_county = 20
-
-for _, county in target_counties.iterrows():
-
-    county_name = county[county_column]
-
-    polygon = county.geometry
-
+    muranga = muranga.to_crs("EPSG:4326")
+    polygon = muranga.geometry.head(1).squeeze()
     minx, miny, maxx, maxy = polygon.bounds
 
-    # Generate a grid larger than necessary,
-    # then keep only points inside the county.
     grid_size = 8
+    lon_values = [minx + (maxx - minx) * i / (grid_size - 1) for i in range(grid_size)]
+    lat_values = [miny + (maxy - miny) * i / (grid_size - 1) for i in range(grid_size)]
 
-    longitude_values = [
-        minx + (maxx - minx) * i / (grid_size - 1)
-        for i in range(grid_size)
+    candidates = [
+        Point(lon, lat)
+        for lon in lon_values
+        for lat in lat_values
+        if polygon.contains(Point(lon, lat))
     ]
 
-    latitude_values = [
-        miny + (maxy - miny) * i / (grid_size - 1)
-        for i in range(grid_size)
-    ]
-
-    candidates = []
-
-    for longitude in longitude_values:
-
-        for latitude in latitude_values:
-
-            point = Point(longitude, latitude)
-
-            if polygon.contains(point):
-
-                candidates.append(point)
-
-    # Select evenly spaced candidates
     if len(candidates) > points_per_county:
-
         step = len(candidates) / points_per_county
-
-        selected = [
-            candidates[int(i * step)]
-            for i in range(points_per_county)
-        ]
-
+        selected = [candidates[int(i * step)] for i in range(points_per_county)]
     else:
-
         selected = candidates
 
-    for point in selected:
-
-        sampling_points.append({
-            "county": county_name,
-            "latitude": point.y,
-            "longitude": point.x
-        })
-
-
-# ---------------------------------------------------------
-# 7. Save sampling points
-# ---------------------------------------------------------
-
-points_df = pd.DataFrame(sampling_points)
-
-output_file = "data/raw/soil_sampling_points.csv"
-
-points_df.to_csv(
-    output_file,
-    index=False
-)
+    return pd.DataFrame([
+        {
+            "county": TARGET_COUNTY,
+            "latitude": round(pt.y, 6),
+            "longitude": round(pt.x, 6),
+        }
+        for pt in selected
+    ])
 
 
-# ---------------------------------------------------------
-# 8. Display results
-# ---------------------------------------------------------
+def main():
+    points_df = generate_muranga_sampling_points(points_per_county=POINTS_COUNT)
 
-print()
-print("=" * 60)
-print("SOIL SAMPLING POINTS CREATED")
-print("=" * 60)
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    points_df.to_csv(OUTPUT_FILE, index=False)
 
-print(points_df.groupby("county").size())
+    print("=" * 60)
+    print(f"SOIL SAMPLING POINTS CREATED — {TARGET_COUNTY.upper()} COUNTY ONLY")
+    print("=" * 60)
+    print(f"Total points: {len(points_df)}")
+    print(f"Saved to:     {OUTPUT_FILE}\n")
+    print(points_df.to_string(index=False))
 
-print()
-print("Total points:", len(points_df))
 
-print()
-print("Saved to:")
-print(output_file)
-
-print()
-print(points_df)
+if __name__ == "__main__":
+    main()

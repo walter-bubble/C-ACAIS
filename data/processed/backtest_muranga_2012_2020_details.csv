@@ -1,0 +1,17 @@
+year,season,yield_mt_ha,rf_favorable_prob,fixed_month_pr_mm,fixed_month_cdd,delayed_month_pr_mm,delayed_month_cdd,eu_plant_now,eu_wait,model_recommendation,optimal_ground_truth,decision_hit,fixed_false_onset_exposed,model_false_onset_exposed,model_truncation_risk,fixed_realized_eu,model_realized_eu
+2012,long_rains,0.891,0.496,20.6,15.8,223.9,1.8,37.05,86.44,WAIT,WAIT,1,1,0,0,37.05,86.44
+2012,short_rains,0.891,0.46,169.5,4.0,188.4,2.1,89.48,86.01,PLANT_NOW,PLANT_NOW,1,0,0,0,89.48,89.48
+2013,long_rains,0.926,0.768,172.1,5.6,328.4,0.5,92.37,91.48,PLANT_NOW,PLANT_NOW,1,0,0,0,92.37,92.37
+2013,short_rains,0.926,0.363,52.5,5.4,199.1,2.1,56.04,84.29,WAIT,WAIT,1,1,0,0,56.04,84.29
+2014,long_rains,0.849,0.424,102.2,3.5,109.6,3.7,83.29,82.09,PLANT_NOW,PLANT_NOW,1,0,0,0,83.29,83.29
+2014,short_rains,0.849,0.297,98.5,3.9,141.0,2.3,80.15,83.12,WAIT,PLANT_NOW,0,0,0,0,80.15,83.12
+2015,long_rains,1.103,0.436,94.1,15.8,239.3,0.4,58.77,85.6,WAIT,WAIT,1,1,0,0,58.77,85.6
+2015,short_rains,1.103,0.51,122.0,2.5,269.1,0.8,90.16,86.9,PLANT_NOW,PLANT_NOW,1,0,0,0,90.16,90.16
+2016,long_rains,0.742,0.777,42.2,16.0,242.2,2.0,50.74,91.64,WAIT,WAIT,1,1,0,0,50.74,91.64
+2016,short_rains,0.742,0.39,43.3,11.6,179.0,1.8,47.49,84.78,WAIT,WAIT,1,1,0,0,47.49,84.78
+2017,long_rains,0.633,0.527,40.5,12.4,120.8,3.4,47.36,86.21,WAIT,WAIT,1,1,0,0,47.36,86.21
+2017,short_rains,0.633,0.466,128.9,6.5,153.3,2.1,85.06,84.39,PLANT_NOW,PLANT_NOW,1,0,0,0,85.06,85.06
+2018,long_rains,0.57,0.896,290.0,3.8,379.9,,98.16,,PLANT_NOW,PLANT_NOW,1,0,0,0,98.16,98.16
+2018,short_rains,0.57,0.351,123.7,4.2,97.9,3.6,86.94,76.37,PLANT_NOW,PLANT_NOW,1,0,0,0,86.94,86.94
+2020,long_rains,0.959,0.661,155.6,2.7,296.7,1.4,93.67,89.57,PLANT_NOW,PLANT_NOW,1,0,0,0,93.67,93.67
+2020,short_rains,0.959,0.086,106.4,8.5,138.4,2.4,71.87,77.9,WAIT,PLANT_NOW,0,0,0,1,71.87,77.9

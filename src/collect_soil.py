@@ -1,19 +1,23 @@
-import requests
 import os
+from pathlib import Path
 import pandas as pd
+import requests
 from dotenv import load_dotenv
 
-# Load .env
 load_dotenv()
 
-# iSDAsoil API
-BASE_URL = "https://api.isda-africa.com/isdasoil/v2"
+# Project root: c-acais-ai/
+BASE_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = BASE_DIR / "data" / "raw"
 
-USERNAME = os.getenv("ISDA_USERNAME")
-PASSWORD = os.getenv("ISDA_PASSWORD")
-CLIENT_SECRET = os.getenv("ISDA_CLIENT_SECRET")
+SAMPLING_POINTS_FILE = RAW_DIR / "soil_sampling_points.csv"
+LEGACY_COMBINED_SOIL_FILE = RAW_DIR / "soil_muranga_machakos.csv"
+OUTPUT_FILE = RAW_DIR / "soil_muranga.csv"
 
-# Soil properties we need
+TARGET_COUNTY = "Murang'a"
+ISDA_BASE_URL = "https://api.isda-africa.com/isdasoil/v2"
+ISDA_LOGIN_URL = "https://api.isda-africa.com/login"
+
 PROPERTIES = [
     "ph",
     "nitrogen_total",
@@ -25,165 +29,148 @@ PROPERTIES = [
     "sand_content",
     "silt_content",
     "texture_class",
-    "cation_exchange_capacity"
+    "cation_exchange_capacity",
 ]
 
-# Load sampling points generated from county boundaries
-sampling_points_file = "data/raw/soil_sampling_points.csv"
 
-locations_df = pd.read_csv(sampling_points_file)
+def get_token() -> str:
+    """Authenticate against the iSDAsoil API using credentials from .env."""
+    username = os.getenv("ISDA_USERNAME")
+    password = os.getenv("ISDA_PASSWORD")
+    client_secret = os.getenv("ISDA_CLIENT_SECRET")
 
-LOCATIONS = locations_df.to_dict("records")
+    if not all([username, password, client_secret]):
+        raise EnvironmentError(
+            "Missing ISDA_USERNAME, ISDA_PASSWORD, or ISDA_CLIENT_SECRET in .env"
+        )
 
-
-def get_token():
-
-    url = "https://api.isda-africa.com/login"
-
-    data = {
-        "username": USERNAME,
-        "password": PASSWORD,
-        "client_secret": CLIENT_SECRET
-    }
-
-    response = requests.post(url, data=data)
-
+    response = requests.post(
+        ISDA_LOGIN_URL,
+        data={
+            "username": username,
+            "password": password,
+            "client_secret": client_secret,
+        },
+        timeout=15,
+    )
     response.raise_for_status()
-
     return response.json()["access_token"]
 
 
-def get_soil_property(token, latitude, longitude, property_name):
-
-    url = f"{BASE_URL}/soilproperty"
-
-    headers = {
-        "Authorization": f"Bearer {token}"
-    }
-
+def get_soil_property(
+    token: str,
+    latitude: float,
+    longitude: float,
+    property_name: str,
+    max_retries: int = 3,
+):
+    """Query a single 0–20 cm soil property from iSDAsoil with automatic retries."""
+    url = f"{ISDA_BASE_URL}/soilproperty"
+    headers = {"Authorization": f"Bearer {token}"}
     params = {
         "lon": longitude,
         "lat": latitude,
         "depth": "0-20",
-        "property": property_name
+        "property": property_name,
     }
 
-    for attempt in range(1, 4):
-
+    for attempt in range(1, max_retries + 1):
         try:
-
-            response = requests.get(
-                url,
-                headers=headers,
-                params=params,
-                timeout=15
-            )
-
+            response = requests.get(url, headers=headers, params=params, timeout=15)
             response.raise_for_status()
-
             data = response.json()
-
-            # Navigate through the iSDAsoil response
-            property_data = data["property"][property_name][0]
-
-            value = property_data["value"]["value"]
-
-            return value
-
-        except requests.exceptions.RequestException as error:
-
-            print(f"  Attempt {attempt}/3 failed: {error}")
-
-            if attempt < 3:
-                print("  Retrying...")
-            else:
-                print("  Giving up on this property.")
+            return data["property"][property_name]["value"]["value"]
+        except (requests.exceptions.RequestException, KeyError, IndexError) as error:
+            print(f"  Attempt {attempt}/{max_retries} failed for {property_name}: {error}")
+            if attempt == max_retries:
                 return None
 
-def collect_soil_data(token):
+
+def collect_soil_data(
+    token: str,
+    points_path: Path = SAMPLING_POINTS_FILE,
+    county: str = TARGET_COUNTY,
+) -> pd.DataFrame:
+    """Fetch iSDAsoil properties strictly for sampling points inside Murang'a County."""
+    if not points_path.exists():
+        raise FileNotFoundError(f"Missing sampling points file: {points_path}")
+
+    locations_df = pd.read_csv(points_path)
+    locations_df["county"] = locations_df["county"].astype(str).str.strip()
+    locations_df = locations_df[
+        locations_df["county"].str.lower() == county.lower()
+    ].reset_index(drop=True)
+
+    if locations_df.empty:
+        raise ValueError(f"No sampling points found for county='{county}' in {points_path}")
 
     records = []
+    total_points = len(locations_df)
 
-    total_points = len(LOCATIONS)
+    for idx, location in locations_df.iterrows():
+        lat = float(location["latitude"])
+        lon = float(location["longitude"])
 
-    for point_number, location in enumerate(LOCATIONS, start=1):
-
-        county = location["county"]
-        latitude = location["latitude"]
-        longitude = location["longitude"]
-
-        print()
-        print("=" * 60)
-        print(f"Point {point_number}/{total_points}")
-        print(f"County: {county}")
-        print(f"Latitude: {latitude}")
-        print(f"Longitude: {longitude}")
+        print("\n" + "=" * 60)
+        print(f"Point {idx + 1}/{total_points} | County: {county} | Lat: {lat}, Lon: {lon}")
         print("=" * 60)
 
         record = {
             "county": county,
-            "latitude": latitude,
-            "longitude": longitude,
-            "depth": "0-20"
+            "latitude": lat,
+            "longitude": lon,
+            "depth": "0-20",
         }
 
-        for property_name in PROPERTIES:
-
-            print(f"Getting {property_name}...")
-
-            try:
-
-                value = get_soil_property(
-                    token,
-                    latitude,
-                    longitude,
-                    property_name
-                )
-
-                record[property_name] = value
-
-                print(f"  {value}")
-
-            except Exception as error:
-
-                print(f"  Failed: {error}")
-
-                record[property_name] = None
+        for prop in PROPERTIES:
+            print(f"Getting {prop}...")
+            val = get_soil_property(token, lat, lon, prop)
+            record[prop] = val
+            print(f"  {val}")
 
         records.append(record)
 
-    return records
+    return pd.DataFrame(records)
+
+
+def extract_muranga_from_existing_csv(
+    legacy_path: Path = LEGACY_COMBINED_SOIL_FILE,
+    output_path: Path = OUTPUT_FILE,
+) -> pd.DataFrame:
+    """Create soil_muranga.csv directly from previously downloaded soil_muranga_machakos.csv."""
+    if not legacy_path.exists():
+        raise FileNotFoundError(f"Missing legacy soil file: {legacy_path}")
+
+    df = pd.read_csv(legacy_path)
+    df["county"] = df["county"].astype(str).str.strip()
+    muranga_df = df[df["county"].str.lower() == TARGET_COUNTY.lower()].reset_index(drop=True)
+
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    muranga_df.to_csv(output_path, index=False)
+    return muranga_df
 
 
 def main():
+    # Use already-collected Murang'a records if available; otherwise query iSDAsoil API
+    if LEGACY_COMBINED_SOIL_FILE.exists() and not OUTPUT_FILE.exists():
+        print(f"Extracting {TARGET_COUNTY} records from {LEGACY_COMBINED_SOIL_FILE.name}...")
+        df = extract_muranga_from_existing_csv()
+        print(f"Saved {len(df)} Murang'a soil records to: {OUTPUT_FILE}")
+        return
 
-    print("Connecting to iSDAsoil...")
-
+    print("Connecting to iSDAsoil API...")
     token = get_token()
-
     print("Successfully authenticated.")
 
-    records = collect_soil_data(token)
+    df = collect_soil_data(token)
+    OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(OUTPUT_FILE, index=False)
 
-    # Convert to DataFrame
-    df = pd.DataFrame(records)
-
-    # Output path
-    output_path = "data/raw/soil_muranga_machakos.csv"
-
-    # Save CSV
-    df.to_csv(output_path, index=False)
-
-    print()
+    print("\n" + "=" * 60)
+    print("SOIL DATA COLLECTION COMPLETE (MURANG'A COUNTY ONLY)")
     print("=" * 60)
-    print("SOIL DATA COLLECTION COMPLETE")
-    print("=" * 60)
-
     print(f"Records collected: {len(df)}")
-    print(f"Saved to: {output_path}")
-
-    print()
-    print(df)
+    print(f"Saved to: {OUTPUT_FILE}")
 
 
 if __name__ == "__main__":
